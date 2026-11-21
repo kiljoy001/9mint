@@ -4,6 +4,7 @@
 replication/ordering state engine for secstore2, and it runs natively on
 Alpine and on 9front.
 
+- Repository: <https://github.com/kiljoy001/9mint>
 - Module path: `github.com/kiljoy001/9mint`
 - Engine/config/ABCI protocol: unchanged from Tendermint v0.34
 - Binary: built from `cmd/tendermint` (`go build -o 9mint ./cmd/tendermint`)
