@@ -11,11 +11,11 @@ import (
 	"github.com/gogo/protobuf/proto"
 	dbm "github.com/tendermint/tm-db"
 
-	abci "github.com/tendermint/tendermint/abci/types"
-	"github.com/tendermint/tendermint/libs/pubsub/query"
-	"github.com/tendermint/tendermint/state/indexer"
-	"github.com/tendermint/tendermint/state/txindex"
-	"github.com/tendermint/tendermint/types"
+	abci "github.com/kiljoy001/9mint/abci/types"
+	"github.com/kiljoy001/9mint/libs/pubsub/query"
+	"github.com/kiljoy001/9mint/state/indexer"
+	"github.com/kiljoy001/9mint/state/txindex"
+	"github.com/kiljoy001/9mint/types"
 )
 
 const (

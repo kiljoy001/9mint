@@ -3,8 +3,8 @@ package mempool
 import (
 	"container/list"
 
-	tmsync "github.com/tendermint/tendermint/libs/sync"
-	"github.com/tendermint/tendermint/types"
+	tmsync "github.com/kiljoy001/9mint/libs/sync"
+	"github.com/kiljoy001/9mint/types"
 )
 
 // TxCache defines an interface for raw transaction caching in a mempool.

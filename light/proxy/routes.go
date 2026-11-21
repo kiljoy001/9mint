@@ -1,13 +1,13 @@
 package proxy
 
 import (
-	"github.com/tendermint/tendermint/libs/bytes"
-	lrpc "github.com/tendermint/tendermint/light/rpc"
-	rpcclient "github.com/tendermint/tendermint/rpc/client"
-	ctypes "github.com/tendermint/tendermint/rpc/core/types"
-	rpcserver "github.com/tendermint/tendermint/rpc/jsonrpc/server"
-	rpctypes "github.com/tendermint/tendermint/rpc/jsonrpc/types"
-	"github.com/tendermint/tendermint/types"
+	"github.com/kiljoy001/9mint/libs/bytes"
+	lrpc "github.com/kiljoy001/9mint/light/rpc"
+	rpcclient "github.com/kiljoy001/9mint/rpc/client"
+	ctypes "github.com/kiljoy001/9mint/rpc/core/types"
+	rpcserver "github.com/kiljoy001/9mint/rpc/jsonrpc/server"
+	rpctypes "github.com/kiljoy001/9mint/rpc/jsonrpc/types"
+	"github.com/kiljoy001/9mint/types"
 )
 
 func RPCRoutes(c *lrpc.Client) map[string]*rpcserver.RPCFunc {

@@ -9,8 +9,8 @@ import (
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 
-	"github.com/tendermint/tendermint/crypto/ed25519"
-	tmrand "github.com/tendermint/tendermint/libs/rand"
+	"github.com/kiljoy001/9mint/crypto/ed25519"
+	tmrand "github.com/kiljoy001/9mint/libs/rand"
 )
 
 func TestLoadOrGenNodeKey(t *testing.T) {

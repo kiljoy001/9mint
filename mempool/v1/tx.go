@@ -4,7 +4,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/tendermint/tendermint/types"
+	"github.com/kiljoy001/9mint/types"
 )
 
 // WrappedTx defines a wrapper around a raw transaction with additional metadata

@@ -9,9 +9,9 @@ import (
 	"sort"
 	"strings"
 
-	"github.com/tendermint/tendermint/crypto/merkle"
-	tmmath "github.com/tendermint/tendermint/libs/math"
-	tmproto "github.com/tendermint/tendermint/proto/tendermint/types"
+	"github.com/kiljoy001/9mint/crypto/merkle"
+	tmmath "github.com/kiljoy001/9mint/libs/math"
+	tmproto "github.com/kiljoy001/9mint/proto/tendermint/types"
 )
 
 const (

@@ -12,8 +12,8 @@ import (
 	"io"
 	"os"
 
-	cs "github.com/tendermint/tendermint/consensus"
-	tmjson "github.com/tendermint/tendermint/libs/json"
+	cs "github.com/kiljoy001/9mint/consensus"
+	tmjson "github.com/kiljoy001/9mint/libs/json"
 )
 
 func main() {

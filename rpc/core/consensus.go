@@ -1,11 +1,11 @@
 package core
 
 import (
-	cm "github.com/tendermint/tendermint/consensus"
-	tmmath "github.com/tendermint/tendermint/libs/math"
-	ctypes "github.com/tendermint/tendermint/rpc/core/types"
-	rpctypes "github.com/tendermint/tendermint/rpc/jsonrpc/types"
-	"github.com/tendermint/tendermint/types"
+	cm "github.com/kiljoy001/9mint/consensus"
+	tmmath "github.com/kiljoy001/9mint/libs/math"
+	ctypes "github.com/kiljoy001/9mint/rpc/core/types"
+	rpctypes "github.com/kiljoy001/9mint/rpc/jsonrpc/types"
+	"github.com/kiljoy001/9mint/types"
 )
 
 // Validators gets the validator set at the given block height.

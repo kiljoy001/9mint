@@ -6,7 +6,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/tendermint/tendermint/libs/log"
+	"github.com/kiljoy001/9mint/libs/log"
 )
 
 func TestLoggerLogsItsErrors(t *testing.T) {

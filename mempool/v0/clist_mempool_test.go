@@ -15,18 +15,18 @@ import (
 	"github.com/stretchr/testify/mock"
 	"github.com/stretchr/testify/require"
 
-	abciclient "github.com/tendermint/tendermint/abci/client"
-	abciclimocks "github.com/tendermint/tendermint/abci/client/mocks"
-	"github.com/tendermint/tendermint/abci/example/kvstore"
-	abciserver "github.com/tendermint/tendermint/abci/server"
-	abci "github.com/tendermint/tendermint/abci/types"
-	"github.com/tendermint/tendermint/config"
-	"github.com/tendermint/tendermint/libs/log"
-	tmrand "github.com/tendermint/tendermint/libs/rand"
-	"github.com/tendermint/tendermint/libs/service"
-	"github.com/tendermint/tendermint/mempool"
-	"github.com/tendermint/tendermint/proxy"
-	"github.com/tendermint/tendermint/types"
+	abciclient "github.com/kiljoy001/9mint/abci/client"
+	abciclimocks "github.com/kiljoy001/9mint/abci/client/mocks"
+	"github.com/kiljoy001/9mint/abci/example/kvstore"
+	abciserver "github.com/kiljoy001/9mint/abci/server"
+	abci "github.com/kiljoy001/9mint/abci/types"
+	"github.com/kiljoy001/9mint/config"
+	"github.com/kiljoy001/9mint/libs/log"
+	tmrand "github.com/kiljoy001/9mint/libs/rand"
+	"github.com/kiljoy001/9mint/libs/service"
+	"github.com/kiljoy001/9mint/mempool"
+	"github.com/kiljoy001/9mint/proxy"
+	"github.com/kiljoy001/9mint/types"
 )
 
 // A cleanupFunc cleans up any config / test files created for a particular
@@ -639,7 +639,7 @@ func TestMempoolTxsBytes(t *testing.T) {
 }
 
 // This will non-deterministically catch some concurrency failures like
-// https://github.com/tendermint/tendermint/issues/3509
+// https://github.com/kiljoy001/9mint/issues/3509
 // TODO: all of the tests should probably also run using the remote proxy app
 // since otherwise we're not actually testing the concurrency of the mempool here!
 func TestMempoolRemoteAppConcurrency(t *testing.T) {

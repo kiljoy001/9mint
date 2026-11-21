@@ -4,9 +4,9 @@ import (
 	"context"
 	"errors"
 
-	"github.com/tendermint/tendermint/libs/pubsub/query"
-	"github.com/tendermint/tendermint/state/indexer"
-	"github.com/tendermint/tendermint/types"
+	"github.com/kiljoy001/9mint/libs/pubsub/query"
+	"github.com/kiljoy001/9mint/state/indexer"
+	"github.com/kiljoy001/9mint/types"
 )
 
 var _ indexer.BlockIndexer = (*BlockerIndexer)(nil)

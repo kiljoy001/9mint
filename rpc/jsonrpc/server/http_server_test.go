@@ -16,8 +16,8 @@ import (
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 
-	"github.com/tendermint/tendermint/libs/log"
-	types "github.com/tendermint/tendermint/rpc/jsonrpc/types"
+	"github.com/kiljoy001/9mint/libs/log"
+	types "github.com/kiljoy001/9mint/rpc/jsonrpc/types"
 )
 
 type sampleResult struct {

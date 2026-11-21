@@ -3,10 +3,10 @@ package privval
 import (
 	"io"
 
-	"github.com/tendermint/tendermint/libs/service"
-	tmsync "github.com/tendermint/tendermint/libs/sync"
-	privvalproto "github.com/tendermint/tendermint/proto/tendermint/privval"
-	"github.com/tendermint/tendermint/types"
+	"github.com/kiljoy001/9mint/libs/service"
+	tmsync "github.com/kiljoy001/9mint/libs/sync"
+	privvalproto "github.com/kiljoy001/9mint/proto/tendermint/privval"
+	"github.com/kiljoy001/9mint/types"
 )
 
 // ValidationRequestHandlerFunc handles different remoteSigner requests

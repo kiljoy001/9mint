@@ -12,14 +12,14 @@ import (
 
 	dbm "github.com/tendermint/tm-db"
 
-	cfg "github.com/tendermint/tendermint/config"
-	tmcon "github.com/tendermint/tendermint/consensus"
-	"github.com/tendermint/tendermint/libs/log"
-	tmos "github.com/tendermint/tendermint/libs/os"
-	"github.com/tendermint/tendermint/proxy"
-	sm "github.com/tendermint/tendermint/state"
-	"github.com/tendermint/tendermint/store"
-	"github.com/tendermint/tendermint/types"
+	cfg "github.com/kiljoy001/9mint/config"
+	tmcon "github.com/kiljoy001/9mint/consensus"
+	"github.com/kiljoy001/9mint/libs/log"
+	tmos "github.com/kiljoy001/9mint/libs/os"
+	"github.com/kiljoy001/9mint/proxy"
+	sm "github.com/kiljoy001/9mint/state"
+	"github.com/kiljoy001/9mint/store"
+	"github.com/kiljoy001/9mint/types"
 )
 
 const (

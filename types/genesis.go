@@ -8,12 +8,12 @@ import (
 	"os"
 	"time"
 
-	"github.com/tendermint/tendermint/crypto"
-	tmbytes "github.com/tendermint/tendermint/libs/bytes"
-	tmjson "github.com/tendermint/tendermint/libs/json"
-	tmos "github.com/tendermint/tendermint/libs/os"
-	tmproto "github.com/tendermint/tendermint/proto/tendermint/types"
-	tmtime "github.com/tendermint/tendermint/types/time"
+	"github.com/kiljoy001/9mint/crypto"
+	tmbytes "github.com/kiljoy001/9mint/libs/bytes"
+	tmjson "github.com/kiljoy001/9mint/libs/json"
+	tmos "github.com/kiljoy001/9mint/libs/os"
+	tmproto "github.com/kiljoy001/9mint/proto/tendermint/types"
+	tmtime "github.com/kiljoy001/9mint/types/time"
 )
 
 const (

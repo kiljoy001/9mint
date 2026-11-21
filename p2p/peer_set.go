@@ -3,7 +3,7 @@ package p2p
 import (
 	"net"
 
-	tmsync "github.com/tendermint/tendermint/libs/sync"
+	tmsync "github.com/kiljoy001/9mint/libs/sync"
 )
 
 // IPeerSet has a (immutable) subset of the methods of PeerSet.

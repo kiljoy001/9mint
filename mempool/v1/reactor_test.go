@@ -12,17 +12,17 @@ import (
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 
-	"github.com/tendermint/tendermint/abci/example/kvstore"
-	"github.com/tendermint/tendermint/p2p/mock"
+	"github.com/kiljoy001/9mint/abci/example/kvstore"
+	"github.com/kiljoy001/9mint/p2p/mock"
 
-	cfg "github.com/tendermint/tendermint/config"
+	cfg "github.com/kiljoy001/9mint/config"
 
-	"github.com/tendermint/tendermint/libs/log"
-	"github.com/tendermint/tendermint/mempool"
-	"github.com/tendermint/tendermint/p2p"
-	memproto "github.com/tendermint/tendermint/proto/tendermint/mempool"
-	"github.com/tendermint/tendermint/proxy"
-	"github.com/tendermint/tendermint/types"
+	"github.com/kiljoy001/9mint/libs/log"
+	"github.com/kiljoy001/9mint/mempool"
+	"github.com/kiljoy001/9mint/p2p"
+	memproto "github.com/kiljoy001/9mint/proto/tendermint/mempool"
+	"github.com/kiljoy001/9mint/proxy"
+	"github.com/kiljoy001/9mint/types"
 )
 
 const (

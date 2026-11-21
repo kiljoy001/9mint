@@ -4,11 +4,11 @@ import (
 	"os"
 	"path/filepath"
 
-	cmd "github.com/tendermint/tendermint/cmd/tendermint/commands"
-	"github.com/tendermint/tendermint/cmd/tendermint/commands/debug"
-	cfg "github.com/tendermint/tendermint/config"
-	"github.com/tendermint/tendermint/libs/cli"
-	nm "github.com/tendermint/tendermint/node"
+	cmd "github.com/kiljoy001/9mint/cmd/tendermint/commands"
+	"github.com/kiljoy001/9mint/cmd/tendermint/commands/debug"
+	cfg "github.com/kiljoy001/9mint/config"
+	"github.com/kiljoy001/9mint/libs/cli"
+	nm "github.com/kiljoy001/9mint/node"
 )
 
 func main() {

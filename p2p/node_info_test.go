@@ -5,7 +5,7 @@ import (
 
 	"github.com/stretchr/testify/assert"
 
-	"github.com/tendermint/tendermint/crypto/ed25519"
+	"github.com/kiljoy001/9mint/crypto/ed25519"
 )
 
 func TestNodeInfoValidate(t *testing.T) {

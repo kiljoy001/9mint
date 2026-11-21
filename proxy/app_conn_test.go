@@ -5,12 +5,12 @@ import (
 	"strings"
 	"testing"
 
-	abcicli "github.com/tendermint/tendermint/abci/client"
-	"github.com/tendermint/tendermint/abci/example/kvstore"
-	"github.com/tendermint/tendermint/abci/server"
-	"github.com/tendermint/tendermint/abci/types"
-	"github.com/tendermint/tendermint/libs/log"
-	tmrand "github.com/tendermint/tendermint/libs/rand"
+	abcicli "github.com/kiljoy001/9mint/abci/client"
+	"github.com/kiljoy001/9mint/abci/example/kvstore"
+	"github.com/kiljoy001/9mint/abci/server"
+	"github.com/kiljoy001/9mint/abci/types"
+	"github.com/kiljoy001/9mint/libs/log"
+	tmrand "github.com/kiljoy001/9mint/libs/rand"
 )
 
 //----------------------------------------

@@ -8,9 +8,9 @@ import (
 
 	dbm "github.com/tendermint/tm-db"
 
-	"github.com/tendermint/tendermint/abci/example/code"
-	"github.com/tendermint/tendermint/abci/types"
-	"github.com/tendermint/tendermint/version"
+	"github.com/kiljoy001/9mint/abci/example/code"
+	"github.com/kiljoy001/9mint/abci/types"
+	"github.com/kiljoy001/9mint/version"
 )
 
 var (

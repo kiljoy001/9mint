@@ -5,8 +5,8 @@ import (
 
 	"github.com/spf13/cobra"
 
-	tmjson "github.com/tendermint/tendermint/libs/json"
-	"github.com/tendermint/tendermint/privval"
+	tmjson "github.com/kiljoy001/9mint/libs/json"
+	"github.com/kiljoy001/9mint/privval"
 )
 
 // GenValidatorCmd allows the generation of a keypair for a

@@ -4,9 +4,9 @@ import (
 	"fmt"
 	"time"
 
-	tmproto "github.com/tendermint/tendermint/proto/tendermint/types"
-	tmversion "github.com/tendermint/tendermint/proto/tendermint/version"
-	"github.com/tendermint/tendermint/version"
+	tmproto "github.com/kiljoy001/9mint/proto/tendermint/types"
+	tmversion "github.com/kiljoy001/9mint/proto/tendermint/version"
+	"github.com/kiljoy001/9mint/version"
 )
 
 func MakeCommit(blockID BlockID, height int64, round int32,

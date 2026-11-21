@@ -9,12 +9,12 @@ import (
 
 	"github.com/gogo/protobuf/proto"
 
-	tmstate "github.com/tendermint/tendermint/proto/tendermint/state"
-	tmproto "github.com/tendermint/tendermint/proto/tendermint/types"
-	tmversion "github.com/tendermint/tendermint/proto/tendermint/version"
-	"github.com/tendermint/tendermint/types"
-	tmtime "github.com/tendermint/tendermint/types/time"
-	"github.com/tendermint/tendermint/version"
+	tmstate "github.com/kiljoy001/9mint/proto/tendermint/state"
+	tmproto "github.com/kiljoy001/9mint/proto/tendermint/types"
+	tmversion "github.com/kiljoy001/9mint/proto/tendermint/version"
+	"github.com/kiljoy001/9mint/types"
+	tmtime "github.com/kiljoy001/9mint/types/time"
+	"github.com/kiljoy001/9mint/version"
 )
 
 // database key

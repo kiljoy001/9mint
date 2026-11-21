@@ -8,18 +8,18 @@ import (
 	"strings"
 	"time"
 
-	abci "github.com/tendermint/tendermint/abci/types"
-	"github.com/tendermint/tendermint/libs/log"
+	abci "github.com/kiljoy001/9mint/abci/types"
+	"github.com/kiljoy001/9mint/libs/log"
 
-	cfg "github.com/tendermint/tendermint/config"
-	tmnet "github.com/tendermint/tendermint/libs/net"
-	nm "github.com/tendermint/tendermint/node"
-	"github.com/tendermint/tendermint/p2p"
-	"github.com/tendermint/tendermint/privval"
-	"github.com/tendermint/tendermint/proxy"
-	ctypes "github.com/tendermint/tendermint/rpc/core/types"
-	core_grpc "github.com/tendermint/tendermint/rpc/grpc"
-	rpcclient "github.com/tendermint/tendermint/rpc/jsonrpc/client"
+	cfg "github.com/kiljoy001/9mint/config"
+	tmnet "github.com/kiljoy001/9mint/libs/net"
+	nm "github.com/kiljoy001/9mint/node"
+	"github.com/kiljoy001/9mint/p2p"
+	"github.com/kiljoy001/9mint/privval"
+	"github.com/kiljoy001/9mint/proxy"
+	ctypes "github.com/kiljoy001/9mint/rpc/core/types"
+	core_grpc "github.com/kiljoy001/9mint/rpc/grpc"
+	rpcclient "github.com/kiljoy001/9mint/rpc/jsonrpc/client"
 )
 
 // Options helps with specifying some parameters for our RPC testing for greater

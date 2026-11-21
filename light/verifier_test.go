@@ -7,9 +7,9 @@ import (
 
 	"github.com/stretchr/testify/assert"
 
-	tmmath "github.com/tendermint/tendermint/libs/math"
-	"github.com/tendermint/tendermint/light"
-	"github.com/tendermint/tendermint/types"
+	tmmath "github.com/kiljoy001/9mint/libs/math"
+	"github.com/kiljoy001/9mint/light"
+	"github.com/kiljoy001/9mint/types"
 )
 
 const (

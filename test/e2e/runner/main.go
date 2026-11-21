@@ -9,10 +9,10 @@ import (
 
 	"github.com/spf13/cobra"
 
-	"github.com/tendermint/tendermint/libs/log"
-	e2e "github.com/tendermint/tendermint/test/e2e/pkg"
-	"github.com/tendermint/tendermint/test/e2e/pkg/infra"
-	"github.com/tendermint/tendermint/test/e2e/pkg/infra/docker"
+	"github.com/kiljoy001/9mint/libs/log"
+	e2e "github.com/kiljoy001/9mint/test/e2e/pkg"
+	"github.com/kiljoy001/9mint/test/e2e/pkg/infra"
+	"github.com/kiljoy001/9mint/test/e2e/pkg/infra/docker"
 )
 
 var (

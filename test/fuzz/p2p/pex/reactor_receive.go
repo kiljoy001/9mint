@@ -3,13 +3,13 @@ package pex
 import (
 	"net"
 
-	"github.com/tendermint/tendermint/config"
-	"github.com/tendermint/tendermint/crypto/ed25519"
-	"github.com/tendermint/tendermint/libs/log"
-	"github.com/tendermint/tendermint/libs/service"
-	"github.com/tendermint/tendermint/p2p"
-	"github.com/tendermint/tendermint/p2p/pex"
-	"github.com/tendermint/tendermint/version"
+	"github.com/kiljoy001/9mint/config"
+	"github.com/kiljoy001/9mint/crypto/ed25519"
+	"github.com/kiljoy001/9mint/libs/log"
+	"github.com/kiljoy001/9mint/libs/service"
+	"github.com/kiljoy001/9mint/p2p"
+	"github.com/kiljoy001/9mint/p2p/pex"
+	"github.com/kiljoy001/9mint/version"
 )
 
 var (

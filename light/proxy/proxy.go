@@ -6,12 +6,12 @@ import (
 	"net"
 	"net/http"
 
-	"github.com/tendermint/tendermint/libs/log"
-	tmpubsub "github.com/tendermint/tendermint/libs/pubsub"
-	"github.com/tendermint/tendermint/light"
-	lrpc "github.com/tendermint/tendermint/light/rpc"
-	rpchttp "github.com/tendermint/tendermint/rpc/client/http"
-	rpcserver "github.com/tendermint/tendermint/rpc/jsonrpc/server"
+	"github.com/kiljoy001/9mint/libs/log"
+	tmpubsub "github.com/kiljoy001/9mint/libs/pubsub"
+	"github.com/kiljoy001/9mint/light"
+	lrpc "github.com/kiljoy001/9mint/light/rpc"
+	rpchttp "github.com/kiljoy001/9mint/rpc/client/http"
+	rpcserver "github.com/kiljoy001/9mint/rpc/jsonrpc/server"
 )
 
 // A Proxy defines parameters for running an HTTP server proxy.

@@ -5,9 +5,9 @@ import (
 	"fmt"
 	"time"
 
-	abci "github.com/tendermint/tendermint/abci/types"
-	"github.com/tendermint/tendermint/crypto/tmhash"
-	tmproto "github.com/tendermint/tendermint/proto/tendermint/types"
+	abci "github.com/kiljoy001/9mint/abci/types"
+	"github.com/kiljoy001/9mint/crypto/tmhash"
+	tmproto "github.com/kiljoy001/9mint/proto/tendermint/types"
 )
 
 const (

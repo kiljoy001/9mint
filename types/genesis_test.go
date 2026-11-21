@@ -7,9 +7,9 @@ import (
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 
-	"github.com/tendermint/tendermint/crypto/ed25519"
-	tmjson "github.com/tendermint/tendermint/libs/json"
-	tmtime "github.com/tendermint/tendermint/types/time"
+	"github.com/kiljoy001/9mint/crypto/ed25519"
+	tmjson "github.com/kiljoy001/9mint/libs/json"
+	tmtime "github.com/kiljoy001/9mint/types/time"
 )
 
 func TestGenesisBad(t *testing.T) {

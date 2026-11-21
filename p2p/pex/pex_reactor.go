@@ -8,13 +8,13 @@ import (
 
 	"github.com/gogo/protobuf/proto"
 
-	"github.com/tendermint/tendermint/libs/cmap"
-	tmmath "github.com/tendermint/tendermint/libs/math"
-	tmrand "github.com/tendermint/tendermint/libs/rand"
-	"github.com/tendermint/tendermint/libs/service"
-	"github.com/tendermint/tendermint/p2p"
-	"github.com/tendermint/tendermint/p2p/conn"
-	tmp2p "github.com/tendermint/tendermint/proto/tendermint/p2p"
+	"github.com/kiljoy001/9mint/libs/cmap"
+	tmmath "github.com/kiljoy001/9mint/libs/math"
+	tmrand "github.com/kiljoy001/9mint/libs/rand"
+	"github.com/kiljoy001/9mint/libs/service"
+	"github.com/kiljoy001/9mint/p2p"
+	"github.com/kiljoy001/9mint/p2p/conn"
+	tmp2p "github.com/kiljoy001/9mint/proto/tendermint/p2p"
 )
 
 type Peer = p2p.Peer

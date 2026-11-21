@@ -7,16 +7,16 @@ import (
 	"fmt"
 	"time"
 
-	abci "github.com/tendermint/tendermint/abci/types"
-	"github.com/tendermint/tendermint/config"
-	"github.com/tendermint/tendermint/libs/log"
-	tmsync "github.com/tendermint/tendermint/libs/sync"
-	"github.com/tendermint/tendermint/light"
-	"github.com/tendermint/tendermint/p2p"
-	ssproto "github.com/tendermint/tendermint/proto/tendermint/statesync"
-	"github.com/tendermint/tendermint/proxy"
-	sm "github.com/tendermint/tendermint/state"
-	"github.com/tendermint/tendermint/types"
+	abci "github.com/kiljoy001/9mint/abci/types"
+	"github.com/kiljoy001/9mint/config"
+	"github.com/kiljoy001/9mint/libs/log"
+	tmsync "github.com/kiljoy001/9mint/libs/sync"
+	"github.com/kiljoy001/9mint/light"
+	"github.com/kiljoy001/9mint/p2p"
+	ssproto "github.com/kiljoy001/9mint/proto/tendermint/statesync"
+	"github.com/kiljoy001/9mint/proxy"
+	sm "github.com/kiljoy001/9mint/state"
+	"github.com/kiljoy001/9mint/types"
 )
 
 const (

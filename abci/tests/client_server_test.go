@@ -5,9 +5,9 @@ import (
 
 	"github.com/stretchr/testify/assert"
 
-	abciclient "github.com/tendermint/tendermint/abci/client"
-	"github.com/tendermint/tendermint/abci/example/kvstore"
-	abciserver "github.com/tendermint/tendermint/abci/server"
+	abciclient "github.com/kiljoy001/9mint/abci/client"
+	"github.com/kiljoy001/9mint/abci/example/kvstore"
+	abciserver "github.com/kiljoy001/9mint/abci/server"
 )
 
 func TestClientServerNoAddrPrefix(t *testing.T) {

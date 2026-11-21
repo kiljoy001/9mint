@@ -1,11 +1,11 @@
 package core
 
 import (
-	abci "github.com/tendermint/tendermint/abci/types"
-	"github.com/tendermint/tendermint/libs/bytes"
-	"github.com/tendermint/tendermint/proxy"
-	ctypes "github.com/tendermint/tendermint/rpc/core/types"
-	rpctypes "github.com/tendermint/tendermint/rpc/jsonrpc/types"
+	abci "github.com/kiljoy001/9mint/abci/types"
+	"github.com/kiljoy001/9mint/libs/bytes"
+	"github.com/kiljoy001/9mint/proxy"
+	ctypes "github.com/kiljoy001/9mint/rpc/core/types"
+	rpctypes "github.com/kiljoy001/9mint/rpc/jsonrpc/types"
 )
 
 // ABCIQuery queries the application for some information.

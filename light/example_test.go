@@ -10,13 +10,13 @@ import (
 
 	dbm "github.com/tendermint/tm-db"
 
-	"github.com/tendermint/tendermint/abci/example/kvstore"
-	"github.com/tendermint/tendermint/libs/log"
-	"github.com/tendermint/tendermint/light"
-	"github.com/tendermint/tendermint/light/provider"
-	httpp "github.com/tendermint/tendermint/light/provider/http"
-	dbs "github.com/tendermint/tendermint/light/store/db"
-	rpctest "github.com/tendermint/tendermint/rpc/test"
+	"github.com/kiljoy001/9mint/abci/example/kvstore"
+	"github.com/kiljoy001/9mint/libs/log"
+	"github.com/kiljoy001/9mint/light"
+	"github.com/kiljoy001/9mint/light/provider"
+	httpp "github.com/kiljoy001/9mint/light/provider/http"
+	dbs "github.com/kiljoy001/9mint/light/store/db"
+	rpctest "github.com/kiljoy001/9mint/rpc/test"
 )
 
 // Automatically getting new headers and verifying them.

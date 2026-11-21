@@ -15,14 +15,14 @@ import (
 
 	"golang.org/x/net/context"
 
-	"github.com/tendermint/tendermint/libs/log"
-	tmnet "github.com/tendermint/tendermint/libs/net"
+	"github.com/kiljoy001/9mint/libs/log"
+	tmnet "github.com/kiljoy001/9mint/libs/net"
 
-	abcicli "github.com/tendermint/tendermint/abci/client"
-	"github.com/tendermint/tendermint/abci/example/code"
-	"github.com/tendermint/tendermint/abci/example/kvstore"
-	abciserver "github.com/tendermint/tendermint/abci/server"
-	"github.com/tendermint/tendermint/abci/types"
+	abcicli "github.com/kiljoy001/9mint/abci/client"
+	"github.com/kiljoy001/9mint/abci/example/code"
+	"github.com/kiljoy001/9mint/abci/example/kvstore"
+	abciserver "github.com/kiljoy001/9mint/abci/server"
+	"github.com/kiljoy001/9mint/abci/types"
 )
 
 func init() {

@@ -7,13 +7,13 @@ import (
 
 	"github.com/gogo/protobuf/proto"
 
-	bc "github.com/tendermint/tendermint/blockchain"
-	"github.com/tendermint/tendermint/libs/log"
-	"github.com/tendermint/tendermint/p2p"
-	bcproto "github.com/tendermint/tendermint/proto/tendermint/blockchain"
-	sm "github.com/tendermint/tendermint/state"
-	"github.com/tendermint/tendermint/store"
-	"github.com/tendermint/tendermint/types"
+	bc "github.com/kiljoy001/9mint/blockchain"
+	"github.com/kiljoy001/9mint/libs/log"
+	"github.com/kiljoy001/9mint/p2p"
+	bcproto "github.com/kiljoy001/9mint/proto/tendermint/blockchain"
+	sm "github.com/kiljoy001/9mint/state"
+	"github.com/kiljoy001/9mint/store"
+	"github.com/kiljoy001/9mint/types"
 )
 
 const (

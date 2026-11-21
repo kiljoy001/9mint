@@ -14,18 +14,18 @@ import (
 
 	dbm "github.com/tendermint/tm-db"
 
-	abci "github.com/tendermint/tendermint/abci/types"
-	cfg "github.com/tendermint/tendermint/config"
-	"github.com/tendermint/tendermint/libs/log"
-	"github.com/tendermint/tendermint/mempool/mock"
-	"github.com/tendermint/tendermint/p2p"
-	bcproto "github.com/tendermint/tendermint/proto/tendermint/blockchain"
-	tmproto "github.com/tendermint/tendermint/proto/tendermint/types"
-	"github.com/tendermint/tendermint/proxy"
-	sm "github.com/tendermint/tendermint/state"
-	"github.com/tendermint/tendermint/store"
-	"github.com/tendermint/tendermint/types"
-	tmtime "github.com/tendermint/tendermint/types/time"
+	abci "github.com/kiljoy001/9mint/abci/types"
+	cfg "github.com/kiljoy001/9mint/config"
+	"github.com/kiljoy001/9mint/libs/log"
+	"github.com/kiljoy001/9mint/mempool/mock"
+	"github.com/kiljoy001/9mint/p2p"
+	bcproto "github.com/kiljoy001/9mint/proto/tendermint/blockchain"
+	tmproto "github.com/kiljoy001/9mint/proto/tendermint/types"
+	"github.com/kiljoy001/9mint/proxy"
+	sm "github.com/kiljoy001/9mint/state"
+	"github.com/kiljoy001/9mint/store"
+	"github.com/kiljoy001/9mint/types"
+	tmtime "github.com/kiljoy001/9mint/types/time"
 )
 
 var config *cfg.Config

@@ -8,16 +8,16 @@ import (
 	"github.com/spf13/cobra"
 	dbm "github.com/tendermint/tm-db"
 
-	abcitypes "github.com/tendermint/tendermint/abci/types"
-	tmcfg "github.com/tendermint/tendermint/config"
-	"github.com/tendermint/tendermint/libs/progressbar"
-	"github.com/tendermint/tendermint/state"
-	"github.com/tendermint/tendermint/state/indexer"
-	blockidxkv "github.com/tendermint/tendermint/state/indexer/block/kv"
-	"github.com/tendermint/tendermint/state/indexer/sink/psql"
-	"github.com/tendermint/tendermint/state/txindex"
-	"github.com/tendermint/tendermint/state/txindex/kv"
-	"github.com/tendermint/tendermint/types"
+	abcitypes "github.com/kiljoy001/9mint/abci/types"
+	tmcfg "github.com/kiljoy001/9mint/config"
+	"github.com/kiljoy001/9mint/libs/progressbar"
+	"github.com/kiljoy001/9mint/state"
+	"github.com/kiljoy001/9mint/state/indexer"
+	blockidxkv "github.com/kiljoy001/9mint/state/indexer/block/kv"
+	"github.com/kiljoy001/9mint/state/indexer/sink/psql"
+	"github.com/kiljoy001/9mint/state/txindex"
+	"github.com/kiljoy001/9mint/state/txindex/kv"
+	"github.com/kiljoy001/9mint/types"
 )
 
 const (

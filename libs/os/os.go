@@ -8,7 +8,7 @@ import (
 	"os/signal"
 	"syscall"
 
-	"github.com/tendermint/tendermint/libs/log"
+	"github.com/kiljoy001/9mint/libs/log"
 )
 
 type logger interface {

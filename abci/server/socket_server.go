@@ -8,11 +8,11 @@ import (
 	"os"
 	"runtime"
 
-	"github.com/tendermint/tendermint/abci/types"
-	tmlog "github.com/tendermint/tendermint/libs/log"
-	tmnet "github.com/tendermint/tendermint/libs/net"
-	"github.com/tendermint/tendermint/libs/service"
-	tmsync "github.com/tendermint/tendermint/libs/sync"
+	"github.com/kiljoy001/9mint/abci/types"
+	tmlog "github.com/kiljoy001/9mint/libs/log"
+	tmnet "github.com/kiljoy001/9mint/libs/net"
+	"github.com/kiljoy001/9mint/libs/service"
+	tmsync "github.com/kiljoy001/9mint/libs/sync"
 )
 
 // var maxNumberConnections = 2

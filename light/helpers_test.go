@@ -3,14 +3,14 @@ package light_test
 import (
 	"time"
 
-	"github.com/tendermint/tendermint/crypto"
-	"github.com/tendermint/tendermint/crypto/ed25519"
-	"github.com/tendermint/tendermint/crypto/tmhash"
-	tmproto "github.com/tendermint/tendermint/proto/tendermint/types"
-	tmversion "github.com/tendermint/tendermint/proto/tendermint/version"
-	"github.com/tendermint/tendermint/types"
-	tmtime "github.com/tendermint/tendermint/types/time"
-	"github.com/tendermint/tendermint/version"
+	"github.com/kiljoy001/9mint/crypto"
+	"github.com/kiljoy001/9mint/crypto/ed25519"
+	"github.com/kiljoy001/9mint/crypto/tmhash"
+	tmproto "github.com/kiljoy001/9mint/proto/tendermint/types"
+	tmversion "github.com/kiljoy001/9mint/proto/tendermint/version"
+	"github.com/kiljoy001/9mint/types"
+	tmtime "github.com/kiljoy001/9mint/types/time"
+	"github.com/kiljoy001/9mint/version"
 )
 
 // privKeys is a helper type for testing.

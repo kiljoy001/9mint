@@ -1,11 +1,11 @@
 package v0
 
 import (
-	"github.com/tendermint/tendermint/abci/example/kvstore"
-	"github.com/tendermint/tendermint/config"
-	mempl "github.com/tendermint/tendermint/mempool"
-	mempoolv0 "github.com/tendermint/tendermint/mempool/v0"
-	"github.com/tendermint/tendermint/proxy"
+	"github.com/kiljoy001/9mint/abci/example/kvstore"
+	"github.com/kiljoy001/9mint/config"
+	mempl "github.com/kiljoy001/9mint/mempool"
+	mempoolv0 "github.com/kiljoy001/9mint/mempool/v0"
+	"github.com/kiljoy001/9mint/proxy"
 )
 
 var mempool mempl.Mempool

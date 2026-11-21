@@ -6,10 +6,10 @@ import (
 
 	"github.com/stretchr/testify/require"
 
-	"github.com/tendermint/tendermint/libs/log"
+	"github.com/kiljoy001/9mint/libs/log"
 
-	"github.com/tendermint/tendermint/libs/pubsub"
-	"github.com/tendermint/tendermint/libs/pubsub/query"
+	"github.com/kiljoy001/9mint/libs/pubsub"
+	"github.com/kiljoy001/9mint/libs/pubsub/query"
 )
 
 func TestExample(t *testing.T) {

@@ -7,14 +7,14 @@ import (
 
 	"github.com/gogo/protobuf/proto"
 
-	cfg "github.com/tendermint/tendermint/config"
-	"github.com/tendermint/tendermint/libs/clist"
-	"github.com/tendermint/tendermint/libs/log"
-	tmsync "github.com/tendermint/tendermint/libs/sync"
-	"github.com/tendermint/tendermint/mempool"
-	"github.com/tendermint/tendermint/p2p"
-	protomem "github.com/tendermint/tendermint/proto/tendermint/mempool"
-	"github.com/tendermint/tendermint/types"
+	cfg "github.com/kiljoy001/9mint/config"
+	"github.com/kiljoy001/9mint/libs/clist"
+	"github.com/kiljoy001/9mint/libs/log"
+	tmsync "github.com/kiljoy001/9mint/libs/sync"
+	"github.com/kiljoy001/9mint/mempool"
+	"github.com/kiljoy001/9mint/p2p"
+	protomem "github.com/kiljoy001/9mint/proto/tendermint/mempool"
+	"github.com/kiljoy001/9mint/types"
 )
 
 // Reactor handles mempool tx broadcasting amongst peers.
@@ -258,7 +258,7 @@ func (memR *Reactor) broadcastTxRoutine(peer p2p.Peer) {
 		}
 
 		// NOTE: Transaction batching was disabled due to
-		// https://github.com/tendermint/tendermint/issues/5796
+		// https://github.com/kiljoy001/9mint/issues/5796
 
 		if _, ok := memTx.senders.Load(peerID); !ok {
 			success := p2p.SendEnvelopeShim(peer, p2p.Envelope{ //nolint: staticcheck

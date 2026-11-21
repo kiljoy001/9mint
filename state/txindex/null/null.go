@@ -4,9 +4,9 @@ import (
 	"context"
 	"errors"
 
-	abci "github.com/tendermint/tendermint/abci/types"
-	"github.com/tendermint/tendermint/libs/pubsub/query"
-	"github.com/tendermint/tendermint/state/txindex"
+	abci "github.com/kiljoy001/9mint/abci/types"
+	"github.com/kiljoy001/9mint/libs/pubsub/query"
+	"github.com/kiljoy001/9mint/state/txindex"
 )
 
 var _ txindex.TxIndexer = (*TxIndex)(nil)

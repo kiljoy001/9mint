@@ -8,10 +8,10 @@ import (
 	"github.com/spf13/cobra"
 	"github.com/spf13/viper"
 
-	cfg "github.com/tendermint/tendermint/config"
-	"github.com/tendermint/tendermint/libs/cli"
-	tmflags "github.com/tendermint/tendermint/libs/cli/flags"
-	"github.com/tendermint/tendermint/libs/log"
+	cfg "github.com/kiljoy001/9mint/config"
+	"github.com/kiljoy001/9mint/libs/cli"
+	tmflags "github.com/kiljoy001/9mint/libs/cli/flags"
+	"github.com/kiljoy001/9mint/libs/log"
 )
 
 var (

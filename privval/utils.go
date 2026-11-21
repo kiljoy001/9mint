@@ -5,9 +5,9 @@ import (
 	"fmt"
 	"net"
 
-	"github.com/tendermint/tendermint/crypto/ed25519"
-	"github.com/tendermint/tendermint/libs/log"
-	tmnet "github.com/tendermint/tendermint/libs/net"
+	"github.com/kiljoy001/9mint/crypto/ed25519"
+	"github.com/kiljoy001/9mint/libs/log"
+	tmnet "github.com/kiljoy001/9mint/libs/net"
 )
 
 // IsConnTimeout returns a boolean indicating whether the error is known to

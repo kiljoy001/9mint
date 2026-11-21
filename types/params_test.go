@@ -8,8 +8,8 @@ import (
 
 	"github.com/stretchr/testify/assert"
 
-	abci "github.com/tendermint/tendermint/abci/types"
-	tmproto "github.com/tendermint/tendermint/proto/tendermint/types"
+	abci "github.com/kiljoy001/9mint/abci/types"
+	tmproto "github.com/kiljoy001/9mint/proto/tendermint/types"
 )
 
 var (

@@ -12,11 +12,11 @@ import (
 
 	dbm "github.com/tendermint/tm-db"
 
-	"github.com/tendermint/tendermint/abci/example/code"
-	abci "github.com/tendermint/tendermint/abci/types"
-	mempl "github.com/tendermint/tendermint/mempool"
-	sm "github.com/tendermint/tendermint/state"
-	"github.com/tendermint/tendermint/types"
+	"github.com/kiljoy001/9mint/abci/example/code"
+	abci "github.com/kiljoy001/9mint/abci/types"
+	mempl "github.com/kiljoy001/9mint/mempool"
+	sm "github.com/kiljoy001/9mint/state"
+	"github.com/kiljoy001/9mint/types"
 )
 
 // for testing

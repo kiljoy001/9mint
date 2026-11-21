@@ -1,8 +1,8 @@
 package psql
 
 import (
-	"github.com/tendermint/tendermint/state/indexer"
-	"github.com/tendermint/tendermint/state/txindex"
+	"github.com/kiljoy001/9mint/state/indexer"
+	"github.com/kiljoy001/9mint/state/txindex"
 )
 
 var (

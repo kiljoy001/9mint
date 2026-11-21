@@ -5,14 +5,14 @@ import (
 	"net"
 	"time"
 
-	"github.com/tendermint/tendermint/crypto"
-	"github.com/tendermint/tendermint/crypto/ed25519"
-	"github.com/tendermint/tendermint/libs/log"
-	tmnet "github.com/tendermint/tendermint/libs/net"
-	tmrand "github.com/tendermint/tendermint/libs/rand"
+	"github.com/kiljoy001/9mint/crypto"
+	"github.com/kiljoy001/9mint/crypto/ed25519"
+	"github.com/kiljoy001/9mint/libs/log"
+	tmnet "github.com/kiljoy001/9mint/libs/net"
+	tmrand "github.com/kiljoy001/9mint/libs/rand"
 
-	"github.com/tendermint/tendermint/config"
-	"github.com/tendermint/tendermint/p2p/conn"
+	"github.com/kiljoy001/9mint/config"
+	"github.com/kiljoy001/9mint/p2p/conn"
 )
 
 const testCh = 0x01

@@ -10,13 +10,13 @@ import (
 
 	"github.com/creachadair/taskgroup"
 
-	abci "github.com/tendermint/tendermint/abci/types"
-	"github.com/tendermint/tendermint/config"
-	"github.com/tendermint/tendermint/libs/clist"
-	"github.com/tendermint/tendermint/libs/log"
-	"github.com/tendermint/tendermint/mempool"
-	"github.com/tendermint/tendermint/proxy"
-	"github.com/tendermint/tendermint/types"
+	abci "github.com/kiljoy001/9mint/abci/types"
+	"github.com/kiljoy001/9mint/config"
+	"github.com/kiljoy001/9mint/libs/clist"
+	"github.com/kiljoy001/9mint/libs/log"
+	"github.com/kiljoy001/9mint/mempool"
+	"github.com/kiljoy001/9mint/proxy"
+	"github.com/kiljoy001/9mint/types"
 )
 
 var _ mempool.Mempool = (*TxMempool)(nil)

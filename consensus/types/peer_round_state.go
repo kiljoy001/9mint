@@ -4,8 +4,8 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/tendermint/tendermint/libs/bits"
-	"github.com/tendermint/tendermint/types"
+	"github.com/kiljoy001/9mint/libs/bits"
+	"github.com/kiljoy001/9mint/types"
 )
 
 //-----------------------------------------------------------------------------

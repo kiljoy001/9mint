@@ -3,10 +3,10 @@ package state
 import (
 	dbm "github.com/tendermint/tm-db"
 
-	abci "github.com/tendermint/tendermint/abci/types"
-	tmstate "github.com/tendermint/tendermint/proto/tendermint/state"
-	tmproto "github.com/tendermint/tendermint/proto/tendermint/types"
-	"github.com/tendermint/tendermint/types"
+	abci "github.com/kiljoy001/9mint/abci/types"
+	tmstate "github.com/kiljoy001/9mint/proto/tendermint/state"
+	tmproto "github.com/kiljoy001/9mint/proto/tendermint/types"
+	"github.com/kiljoy001/9mint/types"
 )
 
 //

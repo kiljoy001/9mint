@@ -6,11 +6,11 @@ import (
 	"fmt"
 	"time"
 
-	abci "github.com/tendermint/tendermint/abci/types"
-	mempl "github.com/tendermint/tendermint/mempool"
-	ctypes "github.com/tendermint/tendermint/rpc/core/types"
-	rpctypes "github.com/tendermint/tendermint/rpc/jsonrpc/types"
-	"github.com/tendermint/tendermint/types"
+	abci "github.com/kiljoy001/9mint/abci/types"
+	mempl "github.com/kiljoy001/9mint/mempool"
+	ctypes "github.com/kiljoy001/9mint/rpc/core/types"
+	rpctypes "github.com/kiljoy001/9mint/rpc/jsonrpc/types"
+	"github.com/kiljoy001/9mint/types"
 )
 
 //-----------------------------------------------------------------------------

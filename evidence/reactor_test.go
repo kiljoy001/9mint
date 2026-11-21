@@ -16,17 +16,17 @@ import (
 
 	dbm "github.com/tendermint/tm-db"
 
-	cfg "github.com/tendermint/tendermint/config"
-	"github.com/tendermint/tendermint/crypto"
-	"github.com/tendermint/tendermint/crypto/tmhash"
-	"github.com/tendermint/tendermint/evidence"
-	"github.com/tendermint/tendermint/evidence/mocks"
-	"github.com/tendermint/tendermint/libs/log"
-	"github.com/tendermint/tendermint/p2p"
-	p2pmocks "github.com/tendermint/tendermint/p2p/mocks"
-	tmproto "github.com/tendermint/tendermint/proto/tendermint/types"
-	sm "github.com/tendermint/tendermint/state"
-	"github.com/tendermint/tendermint/types"
+	cfg "github.com/kiljoy001/9mint/config"
+	"github.com/kiljoy001/9mint/crypto"
+	"github.com/kiljoy001/9mint/crypto/tmhash"
+	"github.com/kiljoy001/9mint/evidence"
+	"github.com/kiljoy001/9mint/evidence/mocks"
+	"github.com/kiljoy001/9mint/libs/log"
+	"github.com/kiljoy001/9mint/p2p"
+	p2pmocks "github.com/kiljoy001/9mint/p2p/mocks"
+	tmproto "github.com/kiljoy001/9mint/proto/tendermint/types"
+	sm "github.com/kiljoy001/9mint/state"
+	"github.com/kiljoy001/9mint/types"
 )
 
 var (

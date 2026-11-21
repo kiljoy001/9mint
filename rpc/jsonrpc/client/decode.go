@@ -5,8 +5,8 @@ import (
 	"errors"
 	"fmt"
 
-	tmjson "github.com/tendermint/tendermint/libs/json"
-	types "github.com/tendermint/tendermint/rpc/jsonrpc/types"
+	tmjson "github.com/kiljoy001/9mint/libs/json"
+	types "github.com/kiljoy001/9mint/rpc/jsonrpc/types"
 )
 
 func unmarshalResponseBytes(

@@ -2,7 +2,7 @@
 Package core defines the Tendermint RPC endpoints.
 
 Tendermint ships with its own JSONRPC library -
-https://github.com/tendermint/tendermint/tree/v0.34.x/rpc/jsonrpc.
+https://github.com/kiljoy001/9mint/tree/v0.34.x/rpc/jsonrpc.
 
 ## Get the list
 

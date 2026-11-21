@@ -18,13 +18,13 @@ import (
 	"context"
 	"reflect"
 
-	"github.com/tendermint/tendermint/libs/bytes"
-	"github.com/tendermint/tendermint/libs/service"
-	"github.com/tendermint/tendermint/rpc/client"
-	"github.com/tendermint/tendermint/rpc/core"
-	ctypes "github.com/tendermint/tendermint/rpc/core/types"
-	rpctypes "github.com/tendermint/tendermint/rpc/jsonrpc/types"
-	"github.com/tendermint/tendermint/types"
+	"github.com/kiljoy001/9mint/libs/bytes"
+	"github.com/kiljoy001/9mint/libs/service"
+	"github.com/kiljoy001/9mint/rpc/client"
+	"github.com/kiljoy001/9mint/rpc/core"
+	ctypes "github.com/kiljoy001/9mint/rpc/core/types"
+	rpctypes "github.com/kiljoy001/9mint/rpc/jsonrpc/types"
+	"github.com/kiljoy001/9mint/types"
 )
 
 // Client wraps arbitrary implementations of the various interfaces.

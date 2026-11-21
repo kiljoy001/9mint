@@ -1,8 +1,8 @@
 package sr25519
 
 import (
-	"github.com/tendermint/tendermint/crypto"
-	tmjson "github.com/tendermint/tendermint/libs/json"
+	"github.com/kiljoy001/9mint/crypto"
+	tmjson "github.com/kiljoy001/9mint/libs/json"
 )
 
 var _ crypto.PrivKey = PrivKey{}

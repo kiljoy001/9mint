@@ -4,13 +4,13 @@ import (
 	"errors"
 	"fmt"
 
-	tmcon "github.com/tendermint/tendermint/consensus"
-	cstypes "github.com/tendermint/tendermint/consensus/types"
-	tmmath "github.com/tendermint/tendermint/libs/math"
-	"github.com/tendermint/tendermint/p2p"
-	tmcons "github.com/tendermint/tendermint/proto/tendermint/consensus"
-	tmproto "github.com/tendermint/tendermint/proto/tendermint/types"
-	"github.com/tendermint/tendermint/types"
+	tmcon "github.com/kiljoy001/9mint/consensus"
+	cstypes "github.com/kiljoy001/9mint/consensus/types"
+	tmmath "github.com/kiljoy001/9mint/libs/math"
+	"github.com/kiljoy001/9mint/p2p"
+	tmcons "github.com/kiljoy001/9mint/proto/tendermint/consensus"
+	tmproto "github.com/kiljoy001/9mint/proto/tendermint/types"
+	"github.com/kiljoy001/9mint/types"
 )
 
 func WALToProto(msg tmcon.WALMessage) (*tmcons.WALMessage, error) {

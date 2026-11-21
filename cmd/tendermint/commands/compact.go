@@ -10,7 +10,7 @@ import (
 	"github.com/syndtr/goleveldb/leveldb/opt"
 	"github.com/syndtr/goleveldb/leveldb/util"
 
-	"github.com/tendermint/tendermint/libs/log"
+	"github.com/kiljoy001/9mint/libs/log"
 )
 
 var CompactGoLevelDBCmd = &cobra.Command{

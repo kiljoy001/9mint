@@ -8,9 +8,9 @@ import (
 	"os"
 	"path/filepath"
 
-	"github.com/tendermint/tendermint/crypto/ed25519"
-	"github.com/tendermint/tendermint/p2p"
-	tmp2p "github.com/tendermint/tendermint/proto/tendermint/p2p"
+	"github.com/kiljoy001/9mint/crypto/ed25519"
+	"github.com/kiljoy001/9mint/p2p"
+	tmp2p "github.com/kiljoy001/9mint/proto/tendermint/p2p"
 )
 
 func main() {

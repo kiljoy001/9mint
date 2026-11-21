@@ -9,12 +9,12 @@ import (
 	"strings"
 	"time"
 
-	abci "github.com/tendermint/tendermint/abci/types"
-	"github.com/tendermint/tendermint/crypto/merkle"
-	"github.com/tendermint/tendermint/crypto/tmhash"
-	tmjson "github.com/tendermint/tendermint/libs/json"
-	tmrand "github.com/tendermint/tendermint/libs/rand"
-	tmproto "github.com/tendermint/tendermint/proto/tendermint/types"
+	abci "github.com/kiljoy001/9mint/abci/types"
+	"github.com/kiljoy001/9mint/crypto/merkle"
+	"github.com/kiljoy001/9mint/crypto/tmhash"
+	tmjson "github.com/kiljoy001/9mint/libs/json"
+	tmrand "github.com/kiljoy001/9mint/libs/rand"
+	tmproto "github.com/kiljoy001/9mint/proto/tendermint/types"
 )
 
 // Evidence represents any provable malicious activity by a validator.

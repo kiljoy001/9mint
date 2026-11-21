@@ -5,10 +5,10 @@ import (
 	"math"
 	"time"
 
-	flow "github.com/tendermint/tendermint/libs/flowrate"
-	"github.com/tendermint/tendermint/libs/log"
-	"github.com/tendermint/tendermint/p2p"
-	"github.com/tendermint/tendermint/types"
+	flow "github.com/kiljoy001/9mint/libs/flowrate"
+	"github.com/kiljoy001/9mint/libs/log"
+	"github.com/kiljoy001/9mint/p2p"
+	"github.com/kiljoy001/9mint/types"
 )
 
 //--------

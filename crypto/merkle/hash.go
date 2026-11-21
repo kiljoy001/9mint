@@ -1,7 +1,7 @@
 package merkle
 
 import (
-	"github.com/tendermint/tendermint/crypto/tmhash"
+	"github.com/kiljoy001/9mint/crypto/tmhash"
 )
 
 // TODO: make these have a large predefined capacity

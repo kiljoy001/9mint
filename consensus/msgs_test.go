@@ -10,13 +10,13 @@ import (
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 
-	"github.com/tendermint/tendermint/crypto/merkle"
-	"github.com/tendermint/tendermint/libs/bits"
-	tmrand "github.com/tendermint/tendermint/libs/rand"
-	"github.com/tendermint/tendermint/p2p"
-	tmcons "github.com/tendermint/tendermint/proto/tendermint/consensus"
-	tmproto "github.com/tendermint/tendermint/proto/tendermint/types"
-	"github.com/tendermint/tendermint/types"
+	"github.com/kiljoy001/9mint/crypto/merkle"
+	"github.com/kiljoy001/9mint/libs/bits"
+	tmrand "github.com/kiljoy001/9mint/libs/rand"
+	"github.com/kiljoy001/9mint/p2p"
+	tmcons "github.com/kiljoy001/9mint/proto/tendermint/consensus"
+	tmproto "github.com/kiljoy001/9mint/proto/tendermint/types"
+	"github.com/kiljoy001/9mint/types"
 )
 
 func TestMsgToProto(t *testing.T) {

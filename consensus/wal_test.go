@@ -13,12 +13,12 @@ import (
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 
-	"github.com/tendermint/tendermint/consensus/types"
-	"github.com/tendermint/tendermint/crypto/merkle"
-	"github.com/tendermint/tendermint/libs/autofile"
-	"github.com/tendermint/tendermint/libs/log"
-	tmtypes "github.com/tendermint/tendermint/types"
-	tmtime "github.com/tendermint/tendermint/types/time"
+	"github.com/kiljoy001/9mint/consensus/types"
+	"github.com/kiljoy001/9mint/crypto/merkle"
+	"github.com/kiljoy001/9mint/libs/autofile"
+	"github.com/kiljoy001/9mint/libs/log"
+	tmtypes "github.com/kiljoy001/9mint/types"
+	tmtime "github.com/kiljoy001/9mint/types/time"
 )
 
 const (

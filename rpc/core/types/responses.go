@@ -4,12 +4,12 @@ import (
 	"encoding/json"
 	"time"
 
-	abci "github.com/tendermint/tendermint/abci/types"
-	"github.com/tendermint/tendermint/crypto"
-	"github.com/tendermint/tendermint/libs/bytes"
-	"github.com/tendermint/tendermint/p2p"
-	tmproto "github.com/tendermint/tendermint/proto/tendermint/types"
-	"github.com/tendermint/tendermint/types"
+	abci "github.com/kiljoy001/9mint/abci/types"
+	"github.com/kiljoy001/9mint/crypto"
+	"github.com/kiljoy001/9mint/libs/bytes"
+	"github.com/kiljoy001/9mint/p2p"
+	tmproto "github.com/kiljoy001/9mint/proto/tendermint/types"
+	"github.com/kiljoy001/9mint/types"
 )
 
 // List of blocks

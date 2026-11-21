@@ -7,14 +7,14 @@ import (
 
 	"github.com/gogo/protobuf/proto"
 
-	abci "github.com/tendermint/tendermint/abci/types"
-	"github.com/tendermint/tendermint/config"
-	tmsync "github.com/tendermint/tendermint/libs/sync"
-	"github.com/tendermint/tendermint/p2p"
-	ssproto "github.com/tendermint/tendermint/proto/tendermint/statesync"
-	"github.com/tendermint/tendermint/proxy"
-	sm "github.com/tendermint/tendermint/state"
-	"github.com/tendermint/tendermint/types"
+	abci "github.com/kiljoy001/9mint/abci/types"
+	"github.com/kiljoy001/9mint/config"
+	tmsync "github.com/kiljoy001/9mint/libs/sync"
+	"github.com/kiljoy001/9mint/p2p"
+	ssproto "github.com/kiljoy001/9mint/proto/tendermint/statesync"
+	"github.com/kiljoy001/9mint/proxy"
+	sm "github.com/kiljoy001/9mint/state"
+	"github.com/kiljoy001/9mint/types"
 )
 
 const (

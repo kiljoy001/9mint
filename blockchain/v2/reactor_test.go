@@ -14,20 +14,20 @@ import (
 	"github.com/stretchr/testify/require"
 	dbm "github.com/tendermint/tm-db"
 
-	abci "github.com/tendermint/tendermint/abci/types"
-	"github.com/tendermint/tendermint/behaviour"
-	cfg "github.com/tendermint/tendermint/config"
-	"github.com/tendermint/tendermint/libs/log"
-	"github.com/tendermint/tendermint/libs/service"
-	"github.com/tendermint/tendermint/mempool/mock"
-	"github.com/tendermint/tendermint/p2p"
-	"github.com/tendermint/tendermint/p2p/conn"
-	bcproto "github.com/tendermint/tendermint/proto/tendermint/blockchain"
-	"github.com/tendermint/tendermint/proxy"
-	sm "github.com/tendermint/tendermint/state"
-	"github.com/tendermint/tendermint/store"
-	"github.com/tendermint/tendermint/types"
-	tmtime "github.com/tendermint/tendermint/types/time"
+	abci "github.com/kiljoy001/9mint/abci/types"
+	"github.com/kiljoy001/9mint/behaviour"
+	cfg "github.com/kiljoy001/9mint/config"
+	"github.com/kiljoy001/9mint/libs/log"
+	"github.com/kiljoy001/9mint/libs/service"
+	"github.com/kiljoy001/9mint/mempool/mock"
+	"github.com/kiljoy001/9mint/p2p"
+	"github.com/kiljoy001/9mint/p2p/conn"
+	bcproto "github.com/kiljoy001/9mint/proto/tendermint/blockchain"
+	"github.com/kiljoy001/9mint/proxy"
+	sm "github.com/kiljoy001/9mint/state"
+	"github.com/kiljoy001/9mint/store"
+	"github.com/kiljoy001/9mint/types"
+	tmtime "github.com/kiljoy001/9mint/types/time"
 )
 
 type mockPeer struct {
@@ -160,7 +160,7 @@ func newTestReactor(p testReactorParams) *BlockchainReactor {
 }
 
 // This test is left here and not deleted to retain the termination cases for
-// future improvement in [#4482](https://github.com/tendermint/tendermint/issues/4482).
+// future improvement in [#4482](https://github.com/kiljoy001/9mint/issues/4482).
 // func TestReactorTerminationScenarios(t *testing.T) {
 
 // 	config := cfg.ResetTestRoot("blockchain_reactor_v2_test")

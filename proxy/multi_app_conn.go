@@ -3,10 +3,10 @@ package proxy
 import (
 	"fmt"
 
-	abcicli "github.com/tendermint/tendermint/abci/client"
-	tmlog "github.com/tendermint/tendermint/libs/log"
-	tmos "github.com/tendermint/tendermint/libs/os"
-	"github.com/tendermint/tendermint/libs/service"
+	abcicli "github.com/kiljoy001/9mint/abci/client"
+	tmlog "github.com/kiljoy001/9mint/libs/log"
+	tmos "github.com/kiljoy001/9mint/libs/os"
+	"github.com/kiljoy001/9mint/libs/service"
 )
 
 const (

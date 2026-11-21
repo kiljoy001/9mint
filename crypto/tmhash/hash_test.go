@@ -7,7 +7,7 @@ import (
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 
-	"github.com/tendermint/tendermint/crypto/tmhash"
+	"github.com/kiljoy001/9mint/crypto/tmhash"
 )
 
 func TestHash(t *testing.T) {

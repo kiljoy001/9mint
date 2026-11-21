@@ -8,7 +8,7 @@ import (
 	"syscall"
 	"time"
 
-	tmrand "github.com/tendermint/tendermint/libs/rand"
+	tmrand "github.com/kiljoy001/9mint/libs/rand"
 )
 
 /* AutoFile usage

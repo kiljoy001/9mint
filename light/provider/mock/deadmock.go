@@ -3,8 +3,8 @@ package mock
 import (
 	"context"
 
-	"github.com/tendermint/tendermint/light/provider"
-	"github.com/tendermint/tendermint/types"
+	"github.com/kiljoy001/9mint/light/provider"
+	"github.com/kiljoy001/9mint/types"
 )
 
 type deadMock struct {

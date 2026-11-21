@@ -5,12 +5,12 @@ import (
 	"fmt"
 	"sort"
 
-	tmmath "github.com/tendermint/tendermint/libs/math"
-	tmquery "github.com/tendermint/tendermint/libs/pubsub/query"
-	ctypes "github.com/tendermint/tendermint/rpc/core/types"
-	rpctypes "github.com/tendermint/tendermint/rpc/jsonrpc/types"
-	blockidxnull "github.com/tendermint/tendermint/state/indexer/block/null"
-	"github.com/tendermint/tendermint/types"
+	tmmath "github.com/kiljoy001/9mint/libs/math"
+	tmquery "github.com/kiljoy001/9mint/libs/pubsub/query"
+	ctypes "github.com/kiljoy001/9mint/rpc/core/types"
+	rpctypes "github.com/kiljoy001/9mint/rpc/jsonrpc/types"
+	blockidxnull "github.com/kiljoy001/9mint/state/indexer/block/null"
+	"github.com/kiljoy001/9mint/types"
 )
 
 // BlockchainInfo gets block headers for minHeight <= height <= maxHeight.

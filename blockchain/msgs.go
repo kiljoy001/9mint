@@ -6,9 +6,9 @@ import (
 
 	"github.com/gogo/protobuf/proto"
 
-	"github.com/tendermint/tendermint/p2p"
-	bcproto "github.com/tendermint/tendermint/proto/tendermint/blockchain"
-	"github.com/tendermint/tendermint/types"
+	"github.com/kiljoy001/9mint/p2p"
+	bcproto "github.com/kiljoy001/9mint/proto/tendermint/blockchain"
+	"github.com/kiljoy001/9mint/types"
 )
 
 const (

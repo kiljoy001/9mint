@@ -3,8 +3,8 @@ package mock
 import (
 	"context"
 
-	"github.com/tendermint/tendermint/rpc/client"
-	ctypes "github.com/tendermint/tendermint/rpc/core/types"
+	"github.com/kiljoy001/9mint/rpc/client"
+	ctypes "github.com/kiljoy001/9mint/rpc/core/types"
 )
 
 // StatusMock returns the result specified by the Call

@@ -3,12 +3,12 @@ package proxy
 import (
 	"fmt"
 
-	abcicli "github.com/tendermint/tendermint/abci/client"
-	"github.com/tendermint/tendermint/abci/example/counter"
-	"github.com/tendermint/tendermint/abci/example/kvstore"
-	"github.com/tendermint/tendermint/abci/types"
-	tmsync "github.com/tendermint/tendermint/libs/sync"
-	e2e "github.com/tendermint/tendermint/test/e2e/app"
+	abcicli "github.com/kiljoy001/9mint/abci/client"
+	"github.com/kiljoy001/9mint/abci/example/counter"
+	"github.com/kiljoy001/9mint/abci/example/kvstore"
+	"github.com/kiljoy001/9mint/abci/types"
+	tmsync "github.com/kiljoy001/9mint/libs/sync"
+	e2e "github.com/kiljoy001/9mint/test/e2e/app"
 )
 
 //go:generate ../scripts/mockery_generate.sh ClientCreator

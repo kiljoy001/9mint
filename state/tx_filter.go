@@ -1,8 +1,8 @@
 package state
 
 import (
-	mempl "github.com/tendermint/tendermint/mempool"
-	"github.com/tendermint/tendermint/types"
+	mempl "github.com/kiljoy001/9mint/mempool"
+	"github.com/kiljoy001/9mint/types"
 )
 
 // TxPreCheck returns a function to filter transactions before processing.

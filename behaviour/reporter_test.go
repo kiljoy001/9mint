@@ -4,8 +4,8 @@ import (
 	"sync"
 	"testing"
 
-	bh "github.com/tendermint/tendermint/behaviour"
-	"github.com/tendermint/tendermint/p2p"
+	bh "github.com/kiljoy001/9mint/behaviour"
+	"github.com/kiljoy001/9mint/p2p"
 )
 
 // TestMockReporter tests the MockReporter's ability to store reported

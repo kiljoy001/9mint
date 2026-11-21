@@ -7,8 +7,8 @@ import (
 
 	"github.com/google/orderedcode"
 
-	"github.com/tendermint/tendermint/libs/pubsub/query"
-	"github.com/tendermint/tendermint/types"
+	"github.com/kiljoy001/9mint/libs/pubsub/query"
+	"github.com/kiljoy001/9mint/types"
 )
 
 func intInSlice(a int, list []int) bool {

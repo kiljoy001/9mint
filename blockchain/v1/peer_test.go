@@ -8,10 +8,10 @@ import (
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 
-	"github.com/tendermint/tendermint/libs/log"
-	tmrand "github.com/tendermint/tendermint/libs/rand"
-	"github.com/tendermint/tendermint/p2p"
-	"github.com/tendermint/tendermint/types"
+	"github.com/kiljoy001/9mint/libs/log"
+	tmrand "github.com/kiljoy001/9mint/libs/rand"
+	"github.com/kiljoy001/9mint/p2p"
+	"github.com/kiljoy001/9mint/types"
 )
 
 func TestPeerMonitor(t *testing.T) {

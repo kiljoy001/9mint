@@ -6,10 +6,10 @@ import (
 	"errors"
 	"fmt"
 
-	"github.com/tendermint/tendermint/crypto/merkle"
-	"github.com/tendermint/tendermint/crypto/tmhash"
-	tmbytes "github.com/tendermint/tendermint/libs/bytes"
-	tmproto "github.com/tendermint/tendermint/proto/tendermint/types"
+	"github.com/kiljoy001/9mint/crypto/merkle"
+	"github.com/kiljoy001/9mint/crypto/tmhash"
+	tmbytes "github.com/kiljoy001/9mint/libs/bytes"
+	tmproto "github.com/kiljoy001/9mint/proto/tendermint/types"
 )
 
 // TxKeySize is the size of the transaction key index

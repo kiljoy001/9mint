@@ -6,8 +6,8 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/tendermint/tendermint/light"
-	"github.com/tendermint/tendermint/types"
+	"github.com/kiljoy001/9mint/light"
+	"github.com/kiljoy001/9mint/types"
 )
 
 // verify verifies the evidence fully by checking:

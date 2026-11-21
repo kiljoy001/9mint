@@ -4,8 +4,8 @@ import (
 	"bytes"
 	"fmt"
 
-	"github.com/tendermint/tendermint/crypto/tmhash"
-	tmcrypto "github.com/tendermint/tendermint/proto/tendermint/crypto"
+	"github.com/kiljoy001/9mint/crypto/tmhash"
+	tmcrypto "github.com/kiljoy001/9mint/proto/tendermint/crypto"
 )
 
 const ProofOpValue = "simple:v"

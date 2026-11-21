@@ -3,7 +3,7 @@ package indexer
 import (
 	"time"
 
-	"github.com/tendermint/tendermint/libs/pubsub/query"
+	"github.com/kiljoy001/9mint/libs/pubsub/query"
 )
 
 // QueryRanges defines a mapping between a composite event key and a QueryRange.

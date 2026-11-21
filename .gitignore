@@ -8,7 +8,7 @@ rpc/test/.tendermint
 .tendermint
 remote_dump
 .revision
-vendor
+# vendor/ is committed in 9mint
 .vagrant
 test/e2e/build
 test/maverick/maverick
@@ -39,7 +39,7 @@ shunit2
 .tendermint-lite
 addrbook.json
 
-*/vendor
+# vendor/ is committed in 9mint
 .vendor-new/
 */.glide
 .terraform
@@ -54,7 +54,7 @@ test/e2e/networks/*/
 test/logs
 test/maverick/maverick
 test/p2p/data/
-vendor
+# vendor/ is committed in 9mint
 test/fuzz/**/corpus
 test/fuzz/**/crashers
 test/fuzz/**/suppressions

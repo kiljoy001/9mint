@@ -3,7 +3,7 @@ package node
 import (
 	"time"
 
-	"github.com/tendermint/tendermint/crypto"
+	"github.com/kiljoy001/9mint/crypto"
 )
 
 type ID struct {

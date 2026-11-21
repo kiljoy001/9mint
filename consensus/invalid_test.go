@@ -3,13 +3,13 @@ package consensus
 import (
 	"testing"
 
-	"github.com/tendermint/tendermint/libs/bytes"
-	"github.com/tendermint/tendermint/libs/log"
-	tmrand "github.com/tendermint/tendermint/libs/rand"
-	"github.com/tendermint/tendermint/p2p"
-	tmcons "github.com/tendermint/tendermint/proto/tendermint/consensus"
-	tmproto "github.com/tendermint/tendermint/proto/tendermint/types"
-	"github.com/tendermint/tendermint/types"
+	"github.com/kiljoy001/9mint/libs/bytes"
+	"github.com/kiljoy001/9mint/libs/log"
+	tmrand "github.com/kiljoy001/9mint/libs/rand"
+	"github.com/kiljoy001/9mint/p2p"
+	tmcons "github.com/kiljoy001/9mint/proto/tendermint/consensus"
+	tmproto "github.com/kiljoy001/9mint/proto/tendermint/types"
+	"github.com/kiljoy001/9mint/types"
 )
 
 //----------------------------------------------

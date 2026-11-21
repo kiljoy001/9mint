@@ -8,11 +8,11 @@ import (
 
 	"github.com/gogo/protobuf/proto"
 
-	"github.com/tendermint/tendermint/libs/cmap"
-	"github.com/tendermint/tendermint/libs/log"
-	"github.com/tendermint/tendermint/libs/service"
+	"github.com/kiljoy001/9mint/libs/cmap"
+	"github.com/kiljoy001/9mint/libs/log"
+	"github.com/kiljoy001/9mint/libs/service"
 
-	tmconn "github.com/tendermint/tendermint/p2p/conn"
+	tmconn "github.com/kiljoy001/9mint/p2p/conn"
 )
 
 //go:generate ../scripts/mockery_generate.sh Peer

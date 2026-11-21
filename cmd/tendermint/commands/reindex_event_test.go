@@ -11,13 +11,13 @@ import (
 
 	dbm "github.com/tendermint/tm-db"
 
-	abcitypes "github.com/tendermint/tendermint/abci/types"
-	tmcfg "github.com/tendermint/tendermint/config"
-	prototmstate "github.com/tendermint/tendermint/proto/tendermint/state"
-	blockmocks "github.com/tendermint/tendermint/state/indexer/mocks"
-	"github.com/tendermint/tendermint/state/mocks"
-	txmocks "github.com/tendermint/tendermint/state/txindex/mocks"
-	"github.com/tendermint/tendermint/types"
+	abcitypes "github.com/kiljoy001/9mint/abci/types"
+	tmcfg "github.com/kiljoy001/9mint/config"
+	prototmstate "github.com/kiljoy001/9mint/proto/tendermint/state"
+	blockmocks "github.com/kiljoy001/9mint/state/indexer/mocks"
+	"github.com/kiljoy001/9mint/state/mocks"
+	txmocks "github.com/kiljoy001/9mint/state/txindex/mocks"
+	"github.com/kiljoy001/9mint/types"
 )
 
 const (

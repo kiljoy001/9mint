@@ -6,9 +6,9 @@ import (
 
 	"github.com/spf13/cobra"
 
-	"github.com/tendermint/tendermint/libs/log"
-	tmos "github.com/tendermint/tendermint/libs/os"
-	"github.com/tendermint/tendermint/privval"
+	"github.com/kiljoy001/9mint/libs/log"
+	tmos "github.com/kiljoy001/9mint/libs/os"
+	"github.com/kiljoy001/9mint/privval"
 )
 
 // ResetAllCmd removes the database of this Tendermint core

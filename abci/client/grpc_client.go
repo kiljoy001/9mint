@@ -9,10 +9,10 @@ import (
 	"golang.org/x/net/context"
 	"google.golang.org/grpc"
 
-	"github.com/tendermint/tendermint/abci/types"
-	tmnet "github.com/tendermint/tendermint/libs/net"
-	"github.com/tendermint/tendermint/libs/service"
-	tmsync "github.com/tendermint/tendermint/libs/sync"
+	"github.com/kiljoy001/9mint/abci/types"
+	tmnet "github.com/kiljoy001/9mint/libs/net"
+	"github.com/kiljoy001/9mint/libs/service"
+	tmsync "github.com/kiljoy001/9mint/libs/sync"
 )
 
 var _ Client = (*grpcClient)(nil)

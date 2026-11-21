@@ -5,15 +5,15 @@ import (
 	"fmt"
 	"time"
 
-	abci "github.com/tendermint/tendermint/abci/types"
-	cryptoenc "github.com/tendermint/tendermint/crypto/encoding"
-	"github.com/tendermint/tendermint/libs/fail"
-	"github.com/tendermint/tendermint/libs/log"
-	mempl "github.com/tendermint/tendermint/mempool"
-	tmstate "github.com/tendermint/tendermint/proto/tendermint/state"
-	tmproto "github.com/tendermint/tendermint/proto/tendermint/types"
-	"github.com/tendermint/tendermint/proxy"
-	"github.com/tendermint/tendermint/types"
+	abci "github.com/kiljoy001/9mint/abci/types"
+	cryptoenc "github.com/kiljoy001/9mint/crypto/encoding"
+	"github.com/kiljoy001/9mint/libs/fail"
+	"github.com/kiljoy001/9mint/libs/log"
+	mempl "github.com/kiljoy001/9mint/mempool"
+	tmstate "github.com/kiljoy001/9mint/proto/tendermint/state"
+	tmproto "github.com/kiljoy001/9mint/proto/tendermint/types"
+	"github.com/kiljoy001/9mint/proxy"
+	"github.com/kiljoy001/9mint/types"
 )
 
 //-----------------------------------------------------------------------------

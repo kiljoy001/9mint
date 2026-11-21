@@ -5,9 +5,9 @@ import (
 
 	"google.golang.org/grpc"
 
-	"github.com/tendermint/tendermint/abci/types"
-	tmnet "github.com/tendermint/tendermint/libs/net"
-	"github.com/tendermint/tendermint/libs/service"
+	"github.com/kiljoy001/9mint/abci/types"
+	tmnet "github.com/kiljoy001/9mint/libs/net"
+	"github.com/kiljoy001/9mint/libs/service"
 )
 
 type GRPCServer struct {

@@ -7,9 +7,9 @@ import (
 
 	"github.com/stretchr/testify/assert"
 
-	"github.com/tendermint/tendermint/crypto"
-	tmversion "github.com/tendermint/tendermint/proto/tendermint/version"
-	"github.com/tendermint/tendermint/version"
+	"github.com/kiljoy001/9mint/crypto"
+	tmversion "github.com/kiljoy001/9mint/proto/tendermint/version"
+	"github.com/kiljoy001/9mint/version"
 )
 
 func TestLightBlockValidateBasic(t *testing.T) {

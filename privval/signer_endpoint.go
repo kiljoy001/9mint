@@ -5,10 +5,10 @@ import (
 	"net"
 	"time"
 
-	"github.com/tendermint/tendermint/libs/protoio"
-	"github.com/tendermint/tendermint/libs/service"
-	tmsync "github.com/tendermint/tendermint/libs/sync"
-	privvalproto "github.com/tendermint/tendermint/proto/tendermint/privval"
+	"github.com/kiljoy001/9mint/libs/protoio"
+	"github.com/kiljoy001/9mint/libs/service"
+	tmsync "github.com/kiljoy001/9mint/libs/sync"
+	privvalproto "github.com/kiljoy001/9mint/proto/tendermint/privval"
 )
 
 const (

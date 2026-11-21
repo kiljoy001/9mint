@@ -6,8 +6,8 @@ import (
 	"os"
 	"path/filepath"
 
-	"github.com/tendermint/tendermint/libs/log"
-	e2e "github.com/tendermint/tendermint/test/e2e/pkg"
+	"github.com/kiljoy001/9mint/libs/log"
+	e2e "github.com/kiljoy001/9mint/test/e2e/pkg"
 )
 
 // Cleanup removes the Docker Compose containers and testnet directory.

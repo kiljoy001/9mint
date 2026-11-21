@@ -7,11 +7,11 @@ import (
 	"path/filepath"
 	"time"
 
-	"github.com/tendermint/tendermint/crypto/ed25519"
-	"github.com/tendermint/tendermint/libs/log"
-	"github.com/tendermint/tendermint/privval"
-	"github.com/tendermint/tendermint/tools/tm-signer-harness/internal"
-	"github.com/tendermint/tendermint/version"
+	"github.com/kiljoy001/9mint/crypto/ed25519"
+	"github.com/kiljoy001/9mint/libs/log"
+	"github.com/kiljoy001/9mint/privval"
+	"github.com/kiljoy001/9mint/tools/tm-signer-harness/internal"
+	"github.com/kiljoy001/9mint/version"
 )
 
 const (

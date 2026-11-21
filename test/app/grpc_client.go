@@ -7,8 +7,8 @@ import (
 
 	"context"
 
-	tmjson "github.com/tendermint/tendermint/libs/json"
-	coregrpc "github.com/tendermint/tendermint/rpc/grpc"
+	tmjson "github.com/kiljoy001/9mint/libs/json"
+	coregrpc "github.com/kiljoy001/9mint/rpc/grpc"
 )
 
 var grpcAddr = "tcp://localhost:36656"

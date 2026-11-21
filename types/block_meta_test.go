@@ -5,8 +5,8 @@ import (
 
 	"github.com/stretchr/testify/require"
 
-	"github.com/tendermint/tendermint/crypto/tmhash"
-	tmrand "github.com/tendermint/tendermint/libs/rand"
+	"github.com/kiljoy001/9mint/crypto/tmhash"
+	tmrand "github.com/kiljoy001/9mint/libs/rand"
 )
 
 func TestBlockMeta_ToProto(t *testing.T) {

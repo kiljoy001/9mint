@@ -1,7 +1,7 @@
 package test
 
 import (
-	tmrand "github.com/tendermint/tendermint/libs/rand"
+	tmrand "github.com/kiljoy001/9mint/libs/rand"
 )
 
 // Contract: !bytes.Equal(input, output) && len(input) >= len(output)

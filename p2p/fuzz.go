@@ -4,9 +4,9 @@ import (
 	"net"
 	"time"
 
-	"github.com/tendermint/tendermint/config"
-	tmrand "github.com/tendermint/tendermint/libs/rand"
-	tmsync "github.com/tendermint/tendermint/libs/sync"
+	"github.com/kiljoy001/9mint/config"
+	tmrand "github.com/kiljoy001/9mint/libs/rand"
+	tmsync "github.com/kiljoy001/9mint/libs/sync"
 )
 
 // FuzzedConnection wraps any net.Conn and depending on the mode either delays

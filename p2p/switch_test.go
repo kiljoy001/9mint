@@ -19,12 +19,12 @@ import (
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 
-	"github.com/tendermint/tendermint/config"
-	"github.com/tendermint/tendermint/crypto/ed25519"
-	"github.com/tendermint/tendermint/libs/log"
-	tmsync "github.com/tendermint/tendermint/libs/sync"
-	"github.com/tendermint/tendermint/p2p/conn"
-	p2pproto "github.com/tendermint/tendermint/proto/tendermint/p2p"
+	"github.com/kiljoy001/9mint/config"
+	"github.com/kiljoy001/9mint/crypto/ed25519"
+	"github.com/kiljoy001/9mint/libs/log"
+	tmsync "github.com/kiljoy001/9mint/libs/sync"
+	"github.com/kiljoy001/9mint/p2p/conn"
+	p2pproto "github.com/kiljoy001/9mint/proto/tendermint/p2p"
 )
 
 var cfg *config.P2PConfig

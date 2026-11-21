@@ -5,10 +5,10 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/tendermint/tendermint/libs/bits"
-	tmjson "github.com/tendermint/tendermint/libs/json"
-	tmsync "github.com/tendermint/tendermint/libs/sync"
-	tmproto "github.com/tendermint/tendermint/proto/tendermint/types"
+	"github.com/kiljoy001/9mint/libs/bits"
+	tmjson "github.com/kiljoy001/9mint/libs/json"
+	tmsync "github.com/kiljoy001/9mint/libs/sync"
+	tmproto "github.com/kiljoy001/9mint/proto/tendermint/types"
 )
 
 const (

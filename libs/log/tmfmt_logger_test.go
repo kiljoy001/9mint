@@ -11,7 +11,7 @@ import (
 	kitlog "github.com/go-kit/log"
 	"github.com/stretchr/testify/assert"
 
-	"github.com/tendermint/tendermint/libs/log"
+	"github.com/kiljoy001/9mint/libs/log"
 )
 
 func TestTMFmtLogger(t *testing.T) {

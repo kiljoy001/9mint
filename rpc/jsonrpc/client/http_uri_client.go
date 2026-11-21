@@ -7,7 +7,7 @@ import (
 	"net/http"
 	"strings"
 
-	types "github.com/tendermint/tendermint/rpc/jsonrpc/types"
+	types "github.com/kiljoy001/9mint/rpc/jsonrpc/types"
 )
 
 const (

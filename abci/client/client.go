@@ -4,9 +4,9 @@ import (
 	"fmt"
 	"sync"
 
-	"github.com/tendermint/tendermint/abci/types"
-	"github.com/tendermint/tendermint/libs/service"
-	tmsync "github.com/tendermint/tendermint/libs/sync"
+	"github.com/kiljoy001/9mint/abci/types"
+	"github.com/kiljoy001/9mint/libs/service"
+	tmsync "github.com/kiljoy001/9mint/libs/sync"
 )
 
 const (
@@ -136,7 +136,7 @@ func (r *ReqRes) InvokeCallback() {
 // marked done and SetCallback is called before calling GetCallback as that
 // will invoke the callback twice and create a potential race condition.
 //
-// ref: https://github.com/tendermint/tendermint/issues/5439
+// ref: https://github.com/kiljoy001/9mint/issues/5439
 func (r *ReqRes) GetCallback() func(*types.Response) {
 	r.mtx.Lock()
 	defer r.mtx.Unlock()

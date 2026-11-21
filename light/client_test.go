@@ -12,12 +12,12 @@ import (
 
 	dbm "github.com/tendermint/tm-db"
 
-	"github.com/tendermint/tendermint/libs/log"
-	"github.com/tendermint/tendermint/light"
-	"github.com/tendermint/tendermint/light/provider"
-	mockp "github.com/tendermint/tendermint/light/provider/mock"
-	dbs "github.com/tendermint/tendermint/light/store/db"
-	"github.com/tendermint/tendermint/types"
+	"github.com/kiljoy001/9mint/libs/log"
+	"github.com/kiljoy001/9mint/light"
+	"github.com/kiljoy001/9mint/light/provider"
+	mockp "github.com/kiljoy001/9mint/light/provider/mock"
+	dbs "github.com/kiljoy001/9mint/light/store/db"
+	"github.com/kiljoy001/9mint/types"
 )
 
 const (

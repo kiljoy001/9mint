@@ -11,8 +11,8 @@ import (
 
 	dbm "github.com/tendermint/tm-db"
 
-	"github.com/tendermint/tendermint/store"
-	"github.com/tendermint/tendermint/test/loadtime/report"
+	"github.com/kiljoy001/9mint/store"
+	"github.com/kiljoy001/9mint/test/loadtime/report"
 )
 
 var (

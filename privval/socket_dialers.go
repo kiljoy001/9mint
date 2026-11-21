@@ -5,9 +5,9 @@ import (
 	"net"
 	"time"
 
-	"github.com/tendermint/tendermint/crypto"
-	tmnet "github.com/tendermint/tendermint/libs/net"
-	p2pconn "github.com/tendermint/tendermint/p2p/conn"
+	"github.com/kiljoy001/9mint/crypto"
+	tmnet "github.com/kiljoy001/9mint/libs/net"
+	p2pconn "github.com/kiljoy001/9mint/p2p/conn"
 )
 
 // Socket errors.

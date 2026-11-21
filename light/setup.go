@@ -4,9 +4,9 @@ import (
 	"context"
 	"time"
 
-	"github.com/tendermint/tendermint/light/provider"
-	"github.com/tendermint/tendermint/light/provider/http"
-	"github.com/tendermint/tendermint/light/store"
+	"github.com/kiljoy001/9mint/light/provider"
+	"github.com/kiljoy001/9mint/light/provider/http"
+	"github.com/kiljoy001/9mint/light/store"
 )
 
 // NewHTTPClient initiates an instance of a light client using HTTP addresses

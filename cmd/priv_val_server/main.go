@@ -5,12 +5,12 @@ import (
 	"os"
 	"time"
 
-	"github.com/tendermint/tendermint/crypto/ed25519"
-	"github.com/tendermint/tendermint/libs/log"
-	tmnet "github.com/tendermint/tendermint/libs/net"
-	tmos "github.com/tendermint/tendermint/libs/os"
+	"github.com/kiljoy001/9mint/crypto/ed25519"
+	"github.com/kiljoy001/9mint/libs/log"
+	tmnet "github.com/kiljoy001/9mint/libs/net"
+	tmos "github.com/kiljoy001/9mint/libs/os"
 
-	"github.com/tendermint/tendermint/privval"
+	"github.com/kiljoy001/9mint/privval"
 )
 
 func main() {

@@ -5,8 +5,8 @@ import (
 	"strings"
 	"testing"
 
-	tmflags "github.com/tendermint/tendermint/libs/cli/flags"
-	"github.com/tendermint/tendermint/libs/log"
+	tmflags "github.com/kiljoy001/9mint/libs/cli/flags"
+	"github.com/kiljoy001/9mint/libs/log"
 )
 
 const (

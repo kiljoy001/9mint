@@ -1,5 +1,11 @@
 # Tendermint
 
+> **9mint** is the maintained fork of classic Tendermint Core v0.34.24 used by
+> hellatablet.  It adds native Plan 9/9front support, commits the patched
+> vendor tree, and uses the module path `github.com/kiljoy001/9mint`.  See
+> [PLAN9.md](./PLAN9.md).  The engine, config format, ABCI protocol, and RPC
+> are unchanged from Tendermint v0.34.
+
 ![banner](docs/tendermint-core-image.jpg)
 
 [Byzantine-Fault Tolerant][bft] [State Machine Replication][smr]. Or

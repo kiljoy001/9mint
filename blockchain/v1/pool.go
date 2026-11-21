@@ -3,9 +3,9 @@ package v1
 import (
 	"sort"
 
-	"github.com/tendermint/tendermint/libs/log"
-	"github.com/tendermint/tendermint/p2p"
-	"github.com/tendermint/tendermint/types"
+	"github.com/kiljoy001/9mint/libs/log"
+	"github.com/kiljoy001/9mint/p2p"
+	"github.com/kiljoy001/9mint/types"
 )
 
 // BlockPool keeps track of the fast sync peers, block requests and block responses.

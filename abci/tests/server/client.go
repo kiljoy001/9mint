@@ -5,9 +5,9 @@ import (
 	"errors"
 	"fmt"
 
-	abcicli "github.com/tendermint/tendermint/abci/client"
-	"github.com/tendermint/tendermint/abci/types"
-	tmrand "github.com/tendermint/tendermint/libs/rand"
+	abcicli "github.com/kiljoy001/9mint/abci/client"
+	"github.com/kiljoy001/9mint/abci/types"
+	tmrand "github.com/kiljoy001/9mint/libs/rand"
 )
 
 func InitChain(client abcicli.Client) error {

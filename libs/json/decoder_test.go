@@ -8,7 +8,7 @@ import (
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 
-	"github.com/tendermint/tendermint/libs/json"
+	"github.com/kiljoy001/9mint/libs/json"
 )
 
 func TestUnmarshal(t *testing.T) {

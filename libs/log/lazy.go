@@ -3,7 +3,7 @@ package log
 import (
 	"fmt"
 
-	tmbytes "github.com/tendermint/tendermint/libs/bytes"
+	tmbytes "github.com/kiljoy001/9mint/libs/bytes"
 )
 
 type LazySprintf struct {

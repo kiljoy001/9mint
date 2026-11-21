@@ -1,8 +1,8 @@
 package crypto
 
 import (
-	"github.com/tendermint/tendermint/crypto/tmhash"
-	"github.com/tendermint/tendermint/libs/bytes"
+	"github.com/kiljoy001/9mint/crypto/tmhash"
+	"github.com/kiljoy001/9mint/libs/bytes"
 )
 
 const (

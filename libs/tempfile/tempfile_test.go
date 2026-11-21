@@ -10,7 +10,7 @@ import (
 
 	"github.com/stretchr/testify/require"
 
-	tmrand "github.com/tendermint/tendermint/libs/rand"
+	tmrand "github.com/kiljoy001/9mint/libs/rand"
 )
 
 func TestWriteFileAtomic(t *testing.T) {

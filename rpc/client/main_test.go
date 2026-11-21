@@ -4,9 +4,9 @@ import (
 	"os"
 	"testing"
 
-	"github.com/tendermint/tendermint/abci/example/kvstore"
-	nm "github.com/tendermint/tendermint/node"
-	rpctest "github.com/tendermint/tendermint/rpc/test"
+	"github.com/kiljoy001/9mint/abci/example/kvstore"
+	nm "github.com/kiljoy001/9mint/node"
+	rpctest "github.com/kiljoy001/9mint/rpc/test"
 )
 
 var node *nm.Node

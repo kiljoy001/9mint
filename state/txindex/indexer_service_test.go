@@ -7,12 +7,12 @@ import (
 	"github.com/stretchr/testify/require"
 	db "github.com/tendermint/tm-db"
 
-	abci "github.com/tendermint/tendermint/abci/types"
-	"github.com/tendermint/tendermint/libs/log"
-	blockidxkv "github.com/tendermint/tendermint/state/indexer/block/kv"
-	"github.com/tendermint/tendermint/state/txindex"
-	"github.com/tendermint/tendermint/state/txindex/kv"
-	"github.com/tendermint/tendermint/types"
+	abci "github.com/kiljoy001/9mint/abci/types"
+	"github.com/kiljoy001/9mint/libs/log"
+	blockidxkv "github.com/kiljoy001/9mint/state/indexer/block/kv"
+	"github.com/kiljoy001/9mint/state/txindex"
+	"github.com/kiljoy001/9mint/state/txindex/kv"
+	"github.com/kiljoy001/9mint/types"
 )
 
 func TestIndexerServiceIndexesBlocks(t *testing.T) {

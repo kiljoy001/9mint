@@ -11,13 +11,13 @@ import (
 
 	"github.com/gogo/protobuf/proto"
 
-	auto "github.com/tendermint/tendermint/libs/autofile"
-	tmjson "github.com/tendermint/tendermint/libs/json"
-	"github.com/tendermint/tendermint/libs/log"
-	tmos "github.com/tendermint/tendermint/libs/os"
-	"github.com/tendermint/tendermint/libs/service"
-	tmcons "github.com/tendermint/tendermint/proto/tendermint/consensus"
-	tmtime "github.com/tendermint/tendermint/types/time"
+	auto "github.com/kiljoy001/9mint/libs/autofile"
+	tmjson "github.com/kiljoy001/9mint/libs/json"
+	"github.com/kiljoy001/9mint/libs/log"
+	tmos "github.com/kiljoy001/9mint/libs/os"
+	"github.com/kiljoy001/9mint/libs/service"
+	tmcons "github.com/kiljoy001/9mint/proto/tendermint/consensus"
+	tmtime "github.com/kiljoy001/9mint/types/time"
 )
 
 const (

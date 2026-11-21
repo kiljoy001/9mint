@@ -8,14 +8,14 @@ import (
 
 	"github.com/stretchr/testify/require"
 
-	"github.com/tendermint/tendermint/libs/log"
-	"github.com/tendermint/tendermint/libs/service"
+	"github.com/kiljoy001/9mint/libs/log"
+	"github.com/kiljoy001/9mint/libs/service"
 
-	abcicli "github.com/tendermint/tendermint/abci/client"
-	"github.com/tendermint/tendermint/abci/example/code"
-	abciserver "github.com/tendermint/tendermint/abci/server"
-	"github.com/tendermint/tendermint/abci/types"
-	tmproto "github.com/tendermint/tendermint/proto/tendermint/types"
+	abcicli "github.com/kiljoy001/9mint/abci/client"
+	"github.com/kiljoy001/9mint/abci/example/code"
+	abciserver "github.com/kiljoy001/9mint/abci/server"
+	"github.com/kiljoy001/9mint/abci/types"
+	tmproto "github.com/kiljoy001/9mint/proto/tendermint/types"
 )
 
 const (

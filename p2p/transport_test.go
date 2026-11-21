@@ -10,10 +10,10 @@ import (
 	"testing"
 	"time"
 
-	"github.com/tendermint/tendermint/crypto/ed25519"
-	"github.com/tendermint/tendermint/libs/protoio"
-	"github.com/tendermint/tendermint/p2p/conn"
-	tmp2p "github.com/tendermint/tendermint/proto/tendermint/p2p"
+	"github.com/kiljoy001/9mint/crypto/ed25519"
+	"github.com/kiljoy001/9mint/libs/protoio"
+	"github.com/kiljoy001/9mint/p2p/conn"
+	tmp2p "github.com/kiljoy001/9mint/proto/tendermint/p2p"
 )
 
 var defaultNodeName = "host_peer"

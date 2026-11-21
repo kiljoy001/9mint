@@ -7,9 +7,9 @@ import (
 	"github.com/gogo/protobuf/proto"
 	"github.com/stretchr/testify/require"
 
-	"github.com/tendermint/tendermint/p2p"
-	ssproto "github.com/tendermint/tendermint/proto/tendermint/statesync"
-	tmproto "github.com/tendermint/tendermint/proto/tendermint/types"
+	"github.com/kiljoy001/9mint/p2p"
+	ssproto "github.com/kiljoy001/9mint/proto/tendermint/statesync"
+	tmproto "github.com/kiljoy001/9mint/proto/tendermint/types"
 )
 
 func TestValidateMsg(t *testing.T) {

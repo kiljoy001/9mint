@@ -13,25 +13,25 @@ import (
 
 	"github.com/spf13/viper"
 
-	"github.com/tendermint/tendermint/abci/server"
-	"github.com/tendermint/tendermint/config"
-	"github.com/tendermint/tendermint/crypto/ed25519"
-	tmflags "github.com/tendermint/tendermint/libs/cli/flags"
-	"github.com/tendermint/tendermint/libs/log"
-	tmnet "github.com/tendermint/tendermint/libs/net"
-	"github.com/tendermint/tendermint/light"
-	lproxy "github.com/tendermint/tendermint/light/proxy"
-	lrpc "github.com/tendermint/tendermint/light/rpc"
-	dbs "github.com/tendermint/tendermint/light/store/db"
-	"github.com/tendermint/tendermint/node"
-	"github.com/tendermint/tendermint/p2p"
-	"github.com/tendermint/tendermint/privval"
-	"github.com/tendermint/tendermint/proxy"
-	rpcserver "github.com/tendermint/tendermint/rpc/jsonrpc/server"
-	"github.com/tendermint/tendermint/test/e2e/app"
-	e2e "github.com/tendermint/tendermint/test/e2e/pkg"
-	mcs "github.com/tendermint/tendermint/test/maverick/consensus"
-	maverick "github.com/tendermint/tendermint/test/maverick/node"
+	"github.com/kiljoy001/9mint/abci/server"
+	"github.com/kiljoy001/9mint/config"
+	"github.com/kiljoy001/9mint/crypto/ed25519"
+	tmflags "github.com/kiljoy001/9mint/libs/cli/flags"
+	"github.com/kiljoy001/9mint/libs/log"
+	tmnet "github.com/kiljoy001/9mint/libs/net"
+	"github.com/kiljoy001/9mint/light"
+	lproxy "github.com/kiljoy001/9mint/light/proxy"
+	lrpc "github.com/kiljoy001/9mint/light/rpc"
+	dbs "github.com/kiljoy001/9mint/light/store/db"
+	"github.com/kiljoy001/9mint/node"
+	"github.com/kiljoy001/9mint/p2p"
+	"github.com/kiljoy001/9mint/privval"
+	"github.com/kiljoy001/9mint/proxy"
+	rpcserver "github.com/kiljoy001/9mint/rpc/jsonrpc/server"
+	"github.com/kiljoy001/9mint/test/e2e/app"
+	e2e "github.com/kiljoy001/9mint/test/e2e/pkg"
+	mcs "github.com/kiljoy001/9mint/test/maverick/consensus"
+	maverick "github.com/kiljoy001/9mint/test/maverick/node"
 )
 
 var logger = log.NewTMLogger(log.NewSyncWriter(os.Stdout))
@@ -182,7 +182,7 @@ func startLightClient(cfg *Config) error {
 	rpccfg.MaxOpenConnections = tmcfg.RPC.MaxOpenConnections
 	// If necessary adjust global WriteTimeout to ensure it's greater than
 	// TimeoutBroadcastTxCommit.
-	// See https://github.com/tendermint/tendermint/issues/3435
+	// See https://github.com/kiljoy001/9mint/issues/3435
 	if rpccfg.WriteTimeout <= tmcfg.RPC.TimeoutBroadcastTxCommit {
 		rpccfg.WriteTimeout = tmcfg.RPC.TimeoutBroadcastTxCommit + 1*time.Second
 	}

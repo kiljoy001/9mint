@@ -6,10 +6,10 @@ import (
 	"fmt"
 	"log"
 
-	"github.com/tendermint/tendermint/abci/example/kvstore"
-	rpchttp "github.com/tendermint/tendermint/rpc/client/http"
-	ctypes "github.com/tendermint/tendermint/rpc/core/types"
-	rpctest "github.com/tendermint/tendermint/rpc/test"
+	"github.com/kiljoy001/9mint/abci/example/kvstore"
+	rpchttp "github.com/kiljoy001/9mint/rpc/client/http"
+	ctypes "github.com/kiljoy001/9mint/rpc/core/types"
+	rpctest "github.com/kiljoy001/9mint/rpc/test"
 )
 
 func ExampleHTTP_simple() {

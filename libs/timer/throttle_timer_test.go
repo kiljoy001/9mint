@@ -8,7 +8,7 @@ import (
 
 	asrt "github.com/stretchr/testify/assert"
 
-	tmsync "github.com/tendermint/tendermint/libs/sync"
+	tmsync "github.com/kiljoy001/9mint/libs/sync"
 )
 
 type thCounter struct {

@@ -4,9 +4,9 @@ import (
 	"reflect"
 	"testing"
 
-	"github.com/tendermint/tendermint/crypto/tmhash"
-	tmrand "github.com/tendermint/tendermint/libs/rand"
-	tmproto "github.com/tendermint/tendermint/proto/tendermint/types"
+	"github.com/kiljoy001/9mint/crypto/tmhash"
+	tmrand "github.com/kiljoy001/9mint/libs/rand"
+	tmproto "github.com/kiljoy001/9mint/proto/tendermint/types"
 )
 
 func TestCanonicalizeBlockID(t *testing.T) {
