@@ -12,6 +12,11 @@ on:
 jobs:
   fuzz-nightly-test:
     runs-on: ubuntu-latest
+    env:
+      # go-fuzz is not vendored, and go-fuzz-build needs go-fuzz-dep
+      # resolvable from the main module.
+      GOFLAGS: -mod=mod
+      GO_FUZZ_COMMIT: e577bee5275c42f9a3ff598ade77fe9806191345
     steps:
       - uses: actions/setup-go@v5
         with:
@@ -21,7 +26,28 @@ jobs:
 
       - name: Install go-fuzz
         working-directory: test/fuzz
-        run: go get -u github.com/dvyukov/go-fuzz/go-fuzz github.com/dvyukov/go-fuzz/go-fuzz-build
+        run: |
+          # go-fuzz and go-fuzz-build used to be installed with `go get -u`,
+          # which upgraded golang.org/x/tools to a release that needs Go 1.21+.
+          # Neither tool has a go.mod, so `go install pkg@version` resolves
+          # x/tools to the latest release as well. Build them from a temporary
+          # module that pins x/tools to the version this repo already uses.
+          go get "github.com/dvyukov/go-fuzz@${GO_FUZZ_COMMIT}"
+
+          tools_dir="$(mktemp -d)"
+          pushd "$tools_dir"
+          go mod init go-fuzz-tools
+          go get "github.com/dvyukov/go-fuzz@${GO_FUZZ_COMMIT}"
+          go get golang.org/x/tools@v0.2.0 \
+                 golang.org/x/mod@v0.6.0 \
+                 golang.org/x/sys@v0.1.0 \
+                 github.com/elazarl/go-bindata-assetfs@v1.0.1 \
+                 github.com/stephens2424/writerset@v1.0.2
+          go install github.com/dvyukov/go-fuzz/go-fuzz \
+                     github.com/dvyukov/go-fuzz/go-fuzz-build
+          popd
+
+          echo "$(go env GOPATH)/bin" >> "$GITHUB_PATH"
 
       - name: Fuzz mempool
         working-directory: test/fuzz
