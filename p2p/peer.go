@@ -15,7 +15,7 @@ import (
 	tmconn "github.com/kiljoy001/9mint/p2p/conn"
 )
 
-//go:generate ../scripts/mockery_generate.sh Peer
+//go:generate ../scripts/mockery_generate.sh PeerWithEnvelope --structname Peer --filename peer.go
 
 const metricsTickerDuration = 10 * time.Second
 
@@ -55,6 +55,14 @@ type Peer interface {
 type EnvelopeSender interface {
 	SendEnvelope(Envelope) bool
 	TrySendEnvelope(Envelope) bool
+}
+
+// PeerWithEnvelope is a Peer that also implements EnvelopeSender. It exists so
+// the generated p2p mock covers both interfaces; the reactor shims accept
+// either a Peer or an EnvelopeSender.
+type PeerWithEnvelope interface {
+	Peer
+	EnvelopeSender
 }
 
 // EnvelopeSendShim implements a shim to allow the legacy peer type that
